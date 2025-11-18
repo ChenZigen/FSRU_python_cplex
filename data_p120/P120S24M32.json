@@ -1,0 +1,2301 @@
+{
+  "missions": [
+    {
+      "id": 0,
+      "demand": 8.0,
+      "quantity": 8.0,
+      "unload_port_id": 0,
+      "port_id": 0,
+      "twl_pick_up": 0,
+      "twu_pick_up": 40,
+      "twl_deliver": 40,
+      "twu_deliver": 80,
+      "time_window_start": 0,
+      "time_window_end": 40,
+      "rt1": [
+        18,
+        23,
+        28
+      ],
+      "rt2": [
+        15,
+        19,
+        24
+      ],
+      "ht1": 10,
+      "ht2": 4,
+      "sail_time": 18,
+      "load_time": 10,
+      "unload_time": 4,
+      "em_price": 1000.0,
+      "emergency_freight": 1000000.0,
+      "delta_ht1": 1.6,
+      "delta_ht2": 3.2,
+      "delta_rt1": [
+        3.2,
+        6.4,
+        8.8
+      ],
+      "delta_rt2": [
+        3.2,
+        4.8,
+        8.0
+      ]
+    },
+    {
+      "id": 1,
+      "demand": 4.5,
+      "quantity": 4.5,
+      "unload_port_id": 0,
+      "port_id": 0,
+      "twl_pick_up": 0,
+      "twu_pick_up": 40,
+      "twl_deliver": 40,
+      "twu_deliver": 80,
+      "time_window_start": 0,
+      "time_window_end": 40,
+      "rt1": [
+        10,
+        13,
+        15
+      ],
+      "rt2": [
+        10,
+        13,
+        15
+      ],
+      "ht1": 6,
+      "ht2": 3,
+      "sail_time": 10,
+      "load_time": 6,
+      "unload_time": 3,
+      "em_price": 1000.0,
+      "emergency_freight": 1000000.0,
+      "delta_ht1": 1.6,
+      "delta_ht2": 3.2,
+      "delta_rt1": [
+        3.2,
+        4.8,
+        8.0
+      ],
+      "delta_rt2": [
+        3.2,
+        4.8,
+        8.0
+      ]
+    },
+    {
+      "id": 2,
+      "demand": 4.0,
+      "quantity": 4.0,
+      "unload_port_id": 1,
+      "port_id": 1,
+      "twl_pick_up": 40,
+      "twu_pick_up": 80,
+      "twl_deliver": 80,
+      "twu_deliver": 120,
+      "time_window_start": 40,
+      "time_window_end": 80,
+      "rt1": [
+        14,
+        18,
+        21
+      ],
+      "rt2": [
+        14,
+        18,
+        21
+      ],
+      "ht1": 5,
+      "ht2": 2,
+      "sail_time": 14,
+      "load_time": 5,
+      "unload_time": 2,
+      "em_price": 1000.0,
+      "emergency_freight": 1000000.0,
+      "delta_ht1": 1.6,
+      "delta_ht2": 3.2,
+      "delta_rt1": [
+        3.2,
+        4.8,
+        8.0
+      ],
+      "delta_rt2": [
+        3.2,
+        4.8,
+        8.0
+      ]
+    },
+    {
+      "id": 3,
+      "demand": 5.0,
+      "quantity": 5.0,
+      "unload_port_id": 1,
+      "port_id": 1,
+      "twl_pick_up": 40,
+      "twu_pick_up": 80,
+      "twl_deliver": 80,
+      "twu_deliver": 120,
+      "time_window_start": 40,
+      "time_window_end": 80,
+      "rt1": [
+        14,
+        18,
+        21
+      ],
+      "rt2": [
+        14,
+        18,
+        21
+      ],
+      "ht1": 7,
+      "ht2": 3,
+      "sail_time": 14,
+      "load_time": 7,
+      "unload_time": 3,
+      "em_price": 1000.0,
+      "emergency_freight": 1000000.0,
+      "delta_ht1": 1.6,
+      "delta_ht2": 3.2,
+      "delta_rt1": [
+        3.2,
+        4.8,
+        8.0
+      ],
+      "delta_rt2": [
+        3.2,
+        4.8,
+        8.0
+      ]
+    },
+    {
+      "id": 4,
+      "demand": 8.0,
+      "quantity": 8.0,
+      "unload_port_id": 0,
+      "port_id": 0,
+      "twl_pick_up": 40,
+      "twu_pick_up": 80,
+      "twl_deliver": 80,
+      "twu_deliver": 120,
+      "time_window_start": 40,
+      "time_window_end": 80,
+      "rt1": [
+        18,
+        23,
+        28
+      ],
+      "rt2": [
+        15,
+        19,
+        24
+      ],
+      "ht1": 10,
+      "ht2": 4,
+      "sail_time": 18,
+      "load_time": 10,
+      "unload_time": 4,
+      "em_price": 1000.0,
+      "emergency_freight": 1000000.0,
+      "delta_ht1": 1.6,
+      "delta_ht2": 3.2,
+      "delta_rt1": [
+        3.2,
+        6.4,
+        8.8
+      ],
+      "delta_rt2": [
+        3.2,
+        4.8,
+        8.0
+      ]
+    },
+    {
+      "id": 5,
+      "demand": 4.5,
+      "quantity": 4.5,
+      "unload_port_id": 0,
+      "port_id": 0,
+      "twl_pick_up": 0,
+      "twu_pick_up": 40,
+      "twl_deliver": 40,
+      "twu_deliver": 80,
+      "time_window_start": 0,
+      "time_window_end": 40,
+      "rt1": [
+        10,
+        13,
+        15
+      ],
+      "rt2": [
+        10,
+        13,
+        15
+      ],
+      "ht1": 6,
+      "ht2": 3,
+      "sail_time": 10,
+      "load_time": 6,
+      "unload_time": 3,
+      "em_price": 1000.0,
+      "emergency_freight": 1000000.0,
+      "delta_ht1": 1.6,
+      "delta_ht2": 3.2,
+      "delta_rt1": [
+        3.2,
+        4.8,
+        8.0
+      ],
+      "delta_rt2": [
+        3.2,
+        4.8,
+        8.0
+      ]
+    },
+    {
+      "id": 6,
+      "demand": 4.0,
+      "quantity": 4.0,
+      "unload_port_id": 1,
+      "port_id": 1,
+      "twl_pick_up": 40,
+      "twu_pick_up": 80,
+      "twl_deliver": 80,
+      "twu_deliver": 120,
+      "time_window_start": 40,
+      "time_window_end": 80,
+      "rt1": [
+        14,
+        18,
+        21
+      ],
+      "rt2": [
+        14,
+        18,
+        21
+      ],
+      "ht1": 5,
+      "ht2": 2,
+      "sail_time": 14,
+      "load_time": 5,
+      "unload_time": 2,
+      "em_price": 1000.0,
+      "emergency_freight": 1000000.0,
+      "delta_ht1": 1.6,
+      "delta_ht2": 3.2,
+      "delta_rt1": [
+        3.2,
+        4.8,
+        8.0
+      ],
+      "delta_rt2": [
+        3.2,
+        4.8,
+        8.0
+      ]
+    },
+    {
+      "id": 7,
+      "demand": 5.0,
+      "quantity": 5.0,
+      "unload_port_id": 1,
+      "port_id": 1,
+      "twl_pick_up": 40,
+      "twu_pick_up": 80,
+      "twl_deliver": 80,
+      "twu_deliver": 120,
+      "time_window_start": 40,
+      "time_window_end": 80,
+      "rt1": [
+        14,
+        18,
+        21
+      ],
+      "rt2": [
+        14,
+        18,
+        21
+      ],
+      "ht1": 7,
+      "ht2": 3,
+      "sail_time": 14,
+      "load_time": 7,
+      "unload_time": 3,
+      "em_price": 1000.0,
+      "emergency_freight": 1000000.0,
+      "delta_ht1": 1.6,
+      "delta_ht2": 3.2,
+      "delta_rt1": [
+        3.2,
+        4.8,
+        8.0
+      ],
+      "delta_rt2": [
+        3.2,
+        4.8,
+        8.0
+      ]
+    },
+    {
+      "id": 8,
+      "demand": 8.0,
+      "quantity": 8.0,
+      "unload_port_id": 2,
+      "port_id": 2,
+      "twl_pick_up": 0,
+      "twu_pick_up": 40,
+      "twl_deliver": 40,
+      "twu_deliver": 80,
+      "time_window_start": 0,
+      "time_window_end": 40,
+      "rt1": [
+        18,
+        23,
+        28
+      ],
+      "rt2": [
+        15,
+        19,
+        24
+      ],
+      "ht1": 10,
+      "ht2": 4,
+      "sail_time": 18,
+      "load_time": 10,
+      "unload_time": 4,
+      "em_price": 1000.0,
+      "emergency_freight": 1000000.0,
+      "delta_ht1": 1.6,
+      "delta_ht2": 3.2,
+      "delta_rt1": [
+        3.2,
+        6.4,
+        8.8
+      ],
+      "delta_rt2": [
+        3.2,
+        4.8,
+        8.0
+      ]
+    },
+    {
+      "id": 9,
+      "demand": 4.5,
+      "quantity": 4.5,
+      "unload_port_id": 2,
+      "port_id": 2,
+      "twl_pick_up": 0,
+      "twu_pick_up": 40,
+      "twl_deliver": 40,
+      "twu_deliver": 80,
+      "time_window_start": 0,
+      "time_window_end": 40,
+      "rt1": [
+        10,
+        13,
+        15
+      ],
+      "rt2": [
+        10,
+        13,
+        15
+      ],
+      "ht1": 6,
+      "ht2": 3,
+      "sail_time": 10,
+      "load_time": 6,
+      "unload_time": 3,
+      "em_price": 1000.0,
+      "emergency_freight": 1000000.0,
+      "delta_ht1": 1.6,
+      "delta_ht2": 3.2,
+      "delta_rt1": [
+        3.2,
+        4.8,
+        8.0
+      ],
+      "delta_rt2": [
+        3.2,
+        4.8,
+        8.0
+      ]
+    },
+    {
+      "id": 10,
+      "demand": 4.0,
+      "quantity": 4.0,
+      "unload_port_id": 3,
+      "port_id": 3,
+      "twl_pick_up": 40,
+      "twu_pick_up": 80,
+      "twl_deliver": 80,
+      "twu_deliver": 120,
+      "time_window_start": 40,
+      "time_window_end": 80,
+      "rt1": [
+        14,
+        18,
+        21
+      ],
+      "rt2": [
+        14,
+        18,
+        21
+      ],
+      "ht1": 5,
+      "ht2": 2,
+      "sail_time": 14,
+      "load_time": 5,
+      "unload_time": 2,
+      "em_price": 1000.0,
+      "emergency_freight": 1000000.0,
+      "delta_ht1": 1.6,
+      "delta_ht2": 3.2,
+      "delta_rt1": [
+        3.2,
+        4.8,
+        8.0
+      ],
+      "delta_rt2": [
+        3.2,
+        4.8,
+        8.0
+      ]
+    },
+    {
+      "id": 11,
+      "demand": 5.0,
+      "quantity": 5.0,
+      "unload_port_id": 3,
+      "port_id": 3,
+      "twl_pick_up": 40,
+      "twu_pick_up": 80,
+      "twl_deliver": 80,
+      "twu_deliver": 120,
+      "time_window_start": 40,
+      "time_window_end": 80,
+      "rt1": [
+        14,
+        18,
+        21
+      ],
+      "rt2": [
+        14,
+        18,
+        21
+      ],
+      "ht1": 7,
+      "ht2": 3,
+      "sail_time": 14,
+      "load_time": 7,
+      "unload_time": 3,
+      "em_price": 1000.0,
+      "emergency_freight": 1000000.0,
+      "delta_ht1": 1.6,
+      "delta_ht2": 3.2,
+      "delta_rt1": [
+        3.2,
+        4.8,
+        8.0
+      ],
+      "delta_rt2": [
+        3.2,
+        4.8,
+        8.0
+      ]
+    },
+    {
+      "id": 12,
+      "demand": 8.0,
+      "quantity": 8.0,
+      "unload_port_id": 2,
+      "port_id": 2,
+      "twl_pick_up": 40,
+      "twu_pick_up": 80,
+      "twl_deliver": 80,
+      "twu_deliver": 120,
+      "time_window_start": 40,
+      "time_window_end": 80,
+      "rt1": [
+        18,
+        23,
+        28
+      ],
+      "rt2": [
+        15,
+        19,
+        24
+      ],
+      "ht1": 10,
+      "ht2": 4,
+      "sail_time": 18,
+      "load_time": 10,
+      "unload_time": 4,
+      "em_price": 1000.0,
+      "emergency_freight": 1000000.0,
+      "delta_ht1": 1.6,
+      "delta_ht2": 3.2,
+      "delta_rt1": [
+        3.2,
+        6.4,
+        8.8
+      ],
+      "delta_rt2": [
+        3.2,
+        4.8,
+        8.0
+      ]
+    },
+    {
+      "id": 13,
+      "demand": 4.5,
+      "quantity": 4.5,
+      "unload_port_id": 2,
+      "port_id": 2,
+      "twl_pick_up": 0,
+      "twu_pick_up": 40,
+      "twl_deliver": 40,
+      "twu_deliver": 80,
+      "time_window_start": 0,
+      "time_window_end": 40,
+      "rt1": [
+        10,
+        13,
+        15
+      ],
+      "rt2": [
+        10,
+        13,
+        15
+      ],
+      "ht1": 6,
+      "ht2": 3,
+      "sail_time": 10,
+      "load_time": 6,
+      "unload_time": 3,
+      "em_price": 1000.0,
+      "emergency_freight": 1000000.0,
+      "delta_ht1": 1.6,
+      "delta_ht2": 3.2,
+      "delta_rt1": [
+        3.2,
+        4.8,
+        8.0
+      ],
+      "delta_rt2": [
+        3.2,
+        4.8,
+        8.0
+      ]
+    },
+    {
+      "id": 14,
+      "demand": 4.0,
+      "quantity": 4.0,
+      "unload_port_id": 3,
+      "port_id": 3,
+      "twl_pick_up": 40,
+      "twu_pick_up": 80,
+      "twl_deliver": 80,
+      "twu_deliver": 120,
+      "time_window_start": 40,
+      "time_window_end": 80,
+      "rt1": [
+        14,
+        18,
+        21
+      ],
+      "rt2": [
+        14,
+        18,
+        21
+      ],
+      "ht1": 5,
+      "ht2": 2,
+      "sail_time": 14,
+      "load_time": 5,
+      "unload_time": 2,
+      "em_price": 1000.0,
+      "emergency_freight": 1000000.0,
+      "delta_ht1": 1.6,
+      "delta_ht2": 3.2,
+      "delta_rt1": [
+        3.2,
+        4.8,
+        8.0
+      ],
+      "delta_rt2": [
+        3.2,
+        4.8,
+        8.0
+      ]
+    },
+    {
+      "id": 15,
+      "demand": 5.0,
+      "quantity": 5.0,
+      "unload_port_id": 3,
+      "port_id": 3,
+      "twl_pick_up": 40,
+      "twu_pick_up": 80,
+      "twl_deliver": 80,
+      "twu_deliver": 120,
+      "time_window_start": 40,
+      "time_window_end": 80,
+      "rt1": [
+        14,
+        18,
+        21
+      ],
+      "rt2": [
+        14,
+        18,
+        21
+      ],
+      "ht1": 7,
+      "ht2": 3,
+      "sail_time": 14,
+      "load_time": 7,
+      "unload_time": 3,
+      "em_price": 1000.0,
+      "emergency_freight": 1000000.0,
+      "delta_ht1": 1.6,
+      "delta_ht2": 3.2,
+      "delta_rt1": [
+        3.2,
+        4.8,
+        8.0
+      ],
+      "delta_rt2": [
+        3.2,
+        4.8,
+        8.0
+      ]
+    },
+    {
+      "id": 16,
+      "demand": 8.0,
+      "quantity": 8.0,
+      "unload_port_id": 4,
+      "port_id": 4,
+      "twl_pick_up": 0,
+      "twu_pick_up": 40,
+      "twl_deliver": 40,
+      "twu_deliver": 80,
+      "time_window_start": 0,
+      "time_window_end": 40,
+      "rt1": [
+        18,
+        23,
+        28
+      ],
+      "rt2": [
+        15,
+        19,
+        24
+      ],
+      "ht1": 10,
+      "ht2": 4,
+      "sail_time": 18,
+      "load_time": 10,
+      "unload_time": 4,
+      "em_price": 1000.0,
+      "emergency_freight": 1000000.0,
+      "delta_ht1": 1.6,
+      "delta_ht2": 3.2,
+      "delta_rt1": [
+        3.2,
+        6.4,
+        8.8
+      ],
+      "delta_rt2": [
+        3.2,
+        4.8,
+        8.0
+      ]
+    },
+    {
+      "id": 17,
+      "demand": 4.5,
+      "quantity": 4.5,
+      "unload_port_id": 4,
+      "port_id": 4,
+      "twl_pick_up": 0,
+      "twu_pick_up": 40,
+      "twl_deliver": 40,
+      "twu_deliver": 80,
+      "time_window_start": 0,
+      "time_window_end": 40,
+      "rt1": [
+        10,
+        13,
+        15
+      ],
+      "rt2": [
+        10,
+        13,
+        15
+      ],
+      "ht1": 6,
+      "ht2": 3,
+      "sail_time": 10,
+      "load_time": 6,
+      "unload_time": 3,
+      "em_price": 1000.0,
+      "emergency_freight": 1000000.0,
+      "delta_ht1": 1.6,
+      "delta_ht2": 3.2,
+      "delta_rt1": [
+        3.2,
+        4.8,
+        8.0
+      ],
+      "delta_rt2": [
+        3.2,
+        4.8,
+        8.0
+      ]
+    },
+    {
+      "id": 18,
+      "demand": 4.0,
+      "quantity": 4.0,
+      "unload_port_id": 5,
+      "port_id": 5,
+      "twl_pick_up": 40,
+      "twu_pick_up": 80,
+      "twl_deliver": 80,
+      "twu_deliver": 120,
+      "time_window_start": 40,
+      "time_window_end": 80,
+      "rt1": [
+        14,
+        18,
+        21
+      ],
+      "rt2": [
+        14,
+        18,
+        21
+      ],
+      "ht1": 5,
+      "ht2": 2,
+      "sail_time": 14,
+      "load_time": 5,
+      "unload_time": 2,
+      "em_price": 1000.0,
+      "emergency_freight": 1000000.0,
+      "delta_ht1": 1.6,
+      "delta_ht2": 3.2,
+      "delta_rt1": [
+        3.2,
+        4.8,
+        8.0
+      ],
+      "delta_rt2": [
+        3.2,
+        4.8,
+        8.0
+      ]
+    },
+    {
+      "id": 19,
+      "demand": 5.0,
+      "quantity": 5.0,
+      "unload_port_id": 5,
+      "port_id": 5,
+      "twl_pick_up": 40,
+      "twu_pick_up": 80,
+      "twl_deliver": 80,
+      "twu_deliver": 120,
+      "time_window_start": 40,
+      "time_window_end": 80,
+      "rt1": [
+        14,
+        18,
+        21
+      ],
+      "rt2": [
+        14,
+        18,
+        21
+      ],
+      "ht1": 7,
+      "ht2": 3,
+      "sail_time": 14,
+      "load_time": 7,
+      "unload_time": 3,
+      "em_price": 1000.0,
+      "emergency_freight": 1000000.0,
+      "delta_ht1": 1.6,
+      "delta_ht2": 3.2,
+      "delta_rt1": [
+        3.2,
+        4.8,
+        8.0
+      ],
+      "delta_rt2": [
+        3.2,
+        4.8,
+        8.0
+      ]
+    },
+    {
+      "id": 20,
+      "demand": 8.0,
+      "quantity": 8.0,
+      "unload_port_id": 4,
+      "port_id": 4,
+      "twl_pick_up": 40,
+      "twu_pick_up": 80,
+      "twl_deliver": 80,
+      "twu_deliver": 120,
+      "time_window_start": 40,
+      "time_window_end": 80,
+      "rt1": [
+        18,
+        23,
+        28
+      ],
+      "rt2": [
+        15,
+        19,
+        24
+      ],
+      "ht1": 10,
+      "ht2": 4,
+      "sail_time": 18,
+      "load_time": 10,
+      "unload_time": 4,
+      "em_price": 1000.0,
+      "emergency_freight": 1000000.0,
+      "delta_ht1": 1.6,
+      "delta_ht2": 3.2,
+      "delta_rt1": [
+        3.2,
+        6.4,
+        8.8
+      ],
+      "delta_rt2": [
+        3.2,
+        4.8,
+        8.0
+      ]
+    },
+    {
+      "id": 21,
+      "demand": 4.5,
+      "quantity": 4.5,
+      "unload_port_id": 4,
+      "port_id": 4,
+      "twl_pick_up": 0,
+      "twu_pick_up": 40,
+      "twl_deliver": 40,
+      "twu_deliver": 80,
+      "time_window_start": 0,
+      "time_window_end": 40,
+      "rt1": [
+        10,
+        13,
+        15
+      ],
+      "rt2": [
+        10,
+        13,
+        15
+      ],
+      "ht1": 6,
+      "ht2": 3,
+      "sail_time": 10,
+      "load_time": 6,
+      "unload_time": 3,
+      "em_price": 1000.0,
+      "emergency_freight": 1000000.0,
+      "delta_ht1": 1.6,
+      "delta_ht2": 3.2,
+      "delta_rt1": [
+        3.2,
+        4.8,
+        8.0
+      ],
+      "delta_rt2": [
+        3.2,
+        4.8,
+        8.0
+      ]
+    },
+    {
+      "id": 22,
+      "demand": 4.0,
+      "quantity": 4.0,
+      "unload_port_id": 5,
+      "port_id": 5,
+      "twl_pick_up": 40,
+      "twu_pick_up": 80,
+      "twl_deliver": 80,
+      "twu_deliver": 120,
+      "time_window_start": 40,
+      "time_window_end": 80,
+      "rt1": [
+        14,
+        18,
+        21
+      ],
+      "rt2": [
+        14,
+        18,
+        21
+      ],
+      "ht1": 5,
+      "ht2": 2,
+      "sail_time": 14,
+      "load_time": 5,
+      "unload_time": 2,
+      "em_price": 1000.0,
+      "emergency_freight": 1000000.0,
+      "delta_ht1": 1.6,
+      "delta_ht2": 3.2,
+      "delta_rt1": [
+        3.2,
+        4.8,
+        8.0
+      ],
+      "delta_rt2": [
+        3.2,
+        4.8,
+        8.0
+      ]
+    },
+    {
+      "id": 23,
+      "demand": 5.0,
+      "quantity": 5.0,
+      "unload_port_id": 5,
+      "port_id": 5,
+      "twl_pick_up": 40,
+      "twu_pick_up": 80,
+      "twl_deliver": 80,
+      "twu_deliver": 120,
+      "time_window_start": 40,
+      "time_window_end": 80,
+      "rt1": [
+        14,
+        18,
+        21
+      ],
+      "rt2": [
+        14,
+        18,
+        21
+      ],
+      "ht1": 7,
+      "ht2": 3,
+      "sail_time": 14,
+      "load_time": 7,
+      "unload_time": 3,
+      "em_price": 1000.0,
+      "emergency_freight": 1000000.0,
+      "delta_ht1": 1.6,
+      "delta_ht2": 3.2,
+      "delta_rt1": [
+        3.2,
+        4.8,
+        8.0
+      ],
+      "delta_rt2": [
+        3.2,
+        4.8,
+        8.0
+      ]
+    },
+    {
+      "id": 24,
+      "demand": 8.0,
+      "quantity": 8.0,
+      "unload_port_id": 6,
+      "port_id": 6,
+      "twl_pick_up": 0,
+      "twu_pick_up": 40,
+      "twl_deliver": 40,
+      "twu_deliver": 80,
+      "time_window_start": 0,
+      "time_window_end": 40,
+      "rt1": [
+        18,
+        23,
+        28
+      ],
+      "rt2": [
+        15,
+        19,
+        24
+      ],
+      "ht1": 10,
+      "ht2": 4,
+      "sail_time": 18,
+      "load_time": 10,
+      "unload_time": 4,
+      "em_price": 1000.0,
+      "emergency_freight": 1000000.0,
+      "delta_ht1": 1.6,
+      "delta_ht2": 3.2,
+      "delta_rt1": [
+        3.2,
+        6.4,
+        8.8
+      ],
+      "delta_rt2": [
+        3.2,
+        4.8,
+        8.0
+      ]
+    },
+    {
+      "id": 25,
+      "demand": 4.5,
+      "quantity": 4.5,
+      "unload_port_id": 6,
+      "port_id": 6,
+      "twl_pick_up": 0,
+      "twu_pick_up": 40,
+      "twl_deliver": 40,
+      "twu_deliver": 80,
+      "time_window_start": 0,
+      "time_window_end": 40,
+      "rt1": [
+        10,
+        13,
+        15
+      ],
+      "rt2": [
+        10,
+        13,
+        15
+      ],
+      "ht1": 6,
+      "ht2": 3,
+      "sail_time": 10,
+      "load_time": 6,
+      "unload_time": 3,
+      "em_price": 1000.0,
+      "emergency_freight": 1000000.0,
+      "delta_ht1": 1.6,
+      "delta_ht2": 3.2,
+      "delta_rt1": [
+        3.2,
+        4.8,
+        8.0
+      ],
+      "delta_rt2": [
+        3.2,
+        4.8,
+        8.0
+      ]
+    },
+    {
+      "id": 26,
+      "demand": 4.0,
+      "quantity": 4.0,
+      "unload_port_id": 7,
+      "port_id": 7,
+      "twl_pick_up": 40,
+      "twu_pick_up": 80,
+      "twl_deliver": 80,
+      "twu_deliver": 120,
+      "time_window_start": 40,
+      "time_window_end": 80,
+      "rt1": [
+        14,
+        18,
+        21
+      ],
+      "rt2": [
+        14,
+        18,
+        21
+      ],
+      "ht1": 5,
+      "ht2": 2,
+      "sail_time": 14,
+      "load_time": 5,
+      "unload_time": 2,
+      "em_price": 1000.0,
+      "emergency_freight": 1000000.0,
+      "delta_ht1": 1.6,
+      "delta_ht2": 3.2,
+      "delta_rt1": [
+        3.2,
+        4.8,
+        8.0
+      ],
+      "delta_rt2": [
+        3.2,
+        4.8,
+        8.0
+      ]
+    },
+    {
+      "id": 27,
+      "demand": 5.0,
+      "quantity": 5.0,
+      "unload_port_id": 7,
+      "port_id": 7,
+      "twl_pick_up": 40,
+      "twu_pick_up": 80,
+      "twl_deliver": 80,
+      "twu_deliver": 120,
+      "time_window_start": 40,
+      "time_window_end": 80,
+      "rt1": [
+        14,
+        18,
+        21
+      ],
+      "rt2": [
+        14,
+        18,
+        21
+      ],
+      "ht1": 7,
+      "ht2": 3,
+      "sail_time": 14,
+      "load_time": 7,
+      "unload_time": 3,
+      "em_price": 1000.0,
+      "emergency_freight": 1000000.0,
+      "delta_ht1": 1.6,
+      "delta_ht2": 3.2,
+      "delta_rt1": [
+        3.2,
+        4.8,
+        8.0
+      ],
+      "delta_rt2": [
+        3.2,
+        4.8,
+        8.0
+      ]
+    },
+    {
+      "id": 28,
+      "demand": 8.0,
+      "quantity": 8.0,
+      "unload_port_id": 6,
+      "port_id": 6,
+      "twl_pick_up": 40,
+      "twu_pick_up": 80,
+      "twl_deliver": 80,
+      "twu_deliver": 120,
+      "time_window_start": 40,
+      "time_window_end": 80,
+      "rt1": [
+        18,
+        23,
+        28
+      ],
+      "rt2": [
+        15,
+        19,
+        24
+      ],
+      "ht1": 10,
+      "ht2": 4,
+      "sail_time": 18,
+      "load_time": 10,
+      "unload_time": 4,
+      "em_price": 1000.0,
+      "emergency_freight": 1000000.0,
+      "delta_ht1": 1.6,
+      "delta_ht2": 3.2,
+      "delta_rt1": [
+        3.2,
+        6.4,
+        8.8
+      ],
+      "delta_rt2": [
+        3.2,
+        4.8,
+        8.0
+      ]
+    },
+    {
+      "id": 29,
+      "demand": 4.5,
+      "quantity": 4.5,
+      "unload_port_id": 6,
+      "port_id": 6,
+      "twl_pick_up": 0,
+      "twu_pick_up": 40,
+      "twl_deliver": 40,
+      "twu_deliver": 80,
+      "time_window_start": 0,
+      "time_window_end": 40,
+      "rt1": [
+        10,
+        13,
+        15
+      ],
+      "rt2": [
+        10,
+        13,
+        15
+      ],
+      "ht1": 6,
+      "ht2": 3,
+      "sail_time": 10,
+      "load_time": 6,
+      "unload_time": 3,
+      "em_price": 1000.0,
+      "emergency_freight": 1000000.0,
+      "delta_ht1": 1.6,
+      "delta_ht2": 3.2,
+      "delta_rt1": [
+        3.2,
+        4.8,
+        8.0
+      ],
+      "delta_rt2": [
+        3.2,
+        4.8,
+        8.0
+      ]
+    },
+    {
+      "id": 30,
+      "demand": 4.0,
+      "quantity": 4.0,
+      "unload_port_id": 7,
+      "port_id": 7,
+      "twl_pick_up": 40,
+      "twu_pick_up": 80,
+      "twl_deliver": 80,
+      "twu_deliver": 120,
+      "time_window_start": 40,
+      "time_window_end": 80,
+      "rt1": [
+        14,
+        18,
+        21
+      ],
+      "rt2": [
+        14,
+        18,
+        21
+      ],
+      "ht1": 5,
+      "ht2": 2,
+      "sail_time": 14,
+      "load_time": 5,
+      "unload_time": 2,
+      "em_price": 1000.0,
+      "emergency_freight": 1000000.0,
+      "delta_ht1": 1.6,
+      "delta_ht2": 3.2,
+      "delta_rt1": [
+        3.2,
+        4.8,
+        8.0
+      ],
+      "delta_rt2": [
+        3.2,
+        4.8,
+        8.0
+      ]
+    },
+    {
+      "id": 31,
+      "demand": 5.0,
+      "quantity": 5.0,
+      "unload_port_id": 7,
+      "port_id": 7,
+      "twl_pick_up": 40,
+      "twu_pick_up": 80,
+      "twl_deliver": 80,
+      "twu_deliver": 120,
+      "time_window_start": 40,
+      "time_window_end": 80,
+      "rt1": [
+        14,
+        18,
+        21
+      ],
+      "rt2": [
+        14,
+        18,
+        21
+      ],
+      "ht1": 7,
+      "ht2": 3,
+      "sail_time": 14,
+      "load_time": 7,
+      "unload_time": 3,
+      "em_price": 1000.0,
+      "emergency_freight": 1000000.0,
+      "delta_ht1": 1.6,
+      "delta_ht2": 3.2,
+      "delta_rt1": [
+        3.2,
+        4.8,
+        8.0
+      ],
+      "delta_rt2": [
+        3.2,
+        4.8,
+        8.0
+      ]
+    }
+  ],
+  "vessels": [
+    {
+      "id": 0,
+      "name": "OIL1",
+      "rent_day": 1.43,
+      "carbon_day": 0.0,
+      "speedrent": [
+        2.75,
+        1.89,
+        1.36
+      ],
+      "speed_carbon": [
+        14.44,
+        9.94,
+        7.13
+      ],
+      "capacity": 12.0,
+      "start_time": 20,
+      "start_rent_time": 0,
+      "end_time": 120,
+      "vt": 1
+    },
+    {
+      "id": 1,
+      "name": "LNG1",
+      "rent_day": 2.57,
+      "carbon_day": 0.0,
+      "speedrent": [
+        2.2,
+        1.52,
+        1.09
+      ],
+      "speed_carbon": [
+        8.66,
+        5.96,
+        4.28
+      ],
+      "capacity": 12.0,
+      "start_time": 20,
+      "start_rent_time": 0,
+      "end_time": 120,
+      "vt": 1
+    },
+    {
+      "id": 2,
+      "name": "OIL2",
+      "rent_day": 0.64,
+      "carbon_day": 0.0,
+      "speedrent": [
+        1.36,
+        0.95,
+        0.72
+      ],
+      "speed_carbon": [
+        7.13,
+        4.99,
+        3.75
+      ],
+      "capacity": 6.0,
+      "start_time": 10,
+      "start_rent_time": 0,
+      "end_time": 120,
+      "vt": 1
+    },
+    {
+      "id": 3,
+      "name": "OIL3",
+      "rent_day": 0.68,
+      "carbon_day": 0.0,
+      "speedrent": [
+        1.43,
+        0.97,
+        0.72
+      ],
+      "speed_carbon": [
+        7.5,
+        5.06,
+        3.75
+      ],
+      "capacity": 7.0,
+      "start_time": 0,
+      "start_rent_time": 0,
+      "end_time": 120,
+      "vt": 1
+    },
+    {
+      "id": 4,
+      "name": "LNG2",
+      "rent_day": 1.22,
+      "carbon_day": 0.0,
+      "speedrent": [
+        1.14,
+        0.77,
+        0.57
+      ],
+      "speed_carbon": [
+        4.5,
+        3.04,
+        2.25
+      ],
+      "capacity": 7.0,
+      "start_time": 0,
+      "start_rent_time": 0,
+      "end_time": 120,
+      "vt": 1
+    },
+    {
+      "id": 5,
+      "name": "OIL4",
+      "rent_day": 1.36,
+      "carbon_day": 0.0,
+      "speedrent": [
+        2.61,
+        1.75,
+        1.32
+      ],
+      "speed_carbon": [
+        13.69,
+        9.19,
+        6.94
+      ],
+      "capacity": 11.0,
+      "start_time": 5,
+      "start_rent_time": 0,
+      "end_time": 120,
+      "vt": 1
+    },
+    {
+      "id": 6,
+      "name": "LNG3",
+      "rent_day": 2.44,
+      "carbon_day": 0.0,
+      "speedrent": [
+        2.24,
+        1.4,
+        1.06
+      ],
+      "speed_carbon": [
+        8.21,
+        5.51,
+        4.16
+      ],
+      "capacity": 11.0,
+      "start_time": 5,
+      "start_rent_time": 0,
+      "end_time": 120,
+      "vt": 1
+    },
+    {
+      "id": 7,
+      "name": "OIL5",
+      "rent_day": 0.57,
+      "carbon_day": 0.0,
+      "speedrent": [
+        1.25,
+        0.86,
+        0.64
+      ],
+      "speed_carbon": [
+        6.56,
+        4.5,
+        3.38
+      ],
+      "capacity": 5.0,
+      "start_time": 20,
+      "start_rent_time": 0,
+      "end_time": 120,
+      "vt": 1
+    },
+    {
+      "id": 8,
+      "name": "OIL6",
+      "rent_day": 0.64,
+      "carbon_day": 0.0,
+      "speedrent": [
+        1.39,
+        0.95,
+        0.75
+      ],
+      "speed_carbon": [
+        7.31,
+        4.99,
+        3.94
+      ],
+      "capacity": 6.0,
+      "start_time": 37,
+      "start_rent_time": 0,
+      "end_time": 120,
+      "vt": 1
+    },
+    {
+      "id": 9,
+      "name": "LNG4",
+      "rent_day": 1.16,
+      "carbon_day": 0.0,
+      "speedrent": [
+        1.12,
+        0.76,
+        0.6
+      ],
+      "speed_carbon": [
+        4.39,
+        2.99,
+        2.36
+      ],
+      "capacity": 6.0,
+      "start_time": 37,
+      "start_rent_time": 0,
+      "end_time": 120,
+      "vt": 1
+    },
+    {
+      "id": 10,
+      "name": "OIL7",
+      "rent_day": 1.32,
+      "carbon_day": 0.0,
+      "speedrent": [
+        2.61,
+        1.79,
+        1.29
+      ],
+      "speed_carbon": [
+        13.69,
+        9.38,
+        6.75
+      ],
+      "capacity": 11.0,
+      "start_time": 4,
+      "start_rent_time": 0,
+      "end_time": 120,
+      "vt": 1
+    },
+    {
+      "id": 11,
+      "name": "LNG5",
+      "rent_day": 2.38,
+      "carbon_day": 0.0,
+      "speedrent": [
+        2.09,
+        1.43,
+        1.03
+      ],
+      "speed_carbon": [
+        8.21,
+        5.63,
+        4.05
+      ],
+      "capacity": 11.0,
+      "start_time": 4,
+      "start_rent_time": 0,
+      "end_time": 120,
+      "vt": 1
+    },
+    {
+      "id": 12,
+      "name": "OIL8",
+      "rent_day": 0.54,
+      "carbon_day": 0.0,
+      "speedrent": [
+        1.25,
+        0.86,
+        0.64
+      ],
+      "speed_carbon": [
+        6.56,
+        4.5,
+        3.38
+      ],
+      "capacity": 5.0,
+      "start_time": 18,
+      "start_rent_time": 0,
+      "end_time": 120,
+      "vt": 1
+    },
+    {
+      "id": 13,
+      "name": "LNG6",
+      "rent_day": 0.97,
+      "carbon_day": 0.0,
+      "speedrent": [
+        1.0,
+        0.69,
+        0.52
+      ],
+      "speed_carbon": [
+        3.94,
+        2.7,
+        2.03
+      ],
+      "capacity": 5.0,
+      "start_time": 18,
+      "start_rent_time": 0,
+      "end_time": 120,
+      "vt": 1
+    },
+    {
+      "id": 14,
+      "name": "OIL9",
+      "rent_day": 0.64,
+      "carbon_day": 0.0,
+      "speedrent": [
+        1.29,
+        0.93,
+        0.75
+      ],
+      "speed_carbon": [
+        6.75,
+        4.88,
+        3.94
+      ],
+      "capacity": 6.0,
+      "start_time": 33,
+      "start_rent_time": 0,
+      "end_time": 120,
+      "vt": 1
+    },
+    {
+      "id": 15,
+      "name": "OIL10",
+      "rent_day": 1.43,
+      "carbon_day": 0.0,
+      "speedrent": [
+        2.79,
+        1.89,
+        1.39
+      ],
+      "speed_carbon": [
+        14.63,
+        9.94,
+        7.31
+      ],
+      "capacity": 12.0,
+      "start_time": 10,
+      "start_rent_time": 0,
+      "end_time": 120,
+      "vt": 1
+    },
+    {
+      "id": 16,
+      "name": "LNG7",
+      "rent_day": 2.57,
+      "carbon_day": 0.0,
+      "speedrent": [
+        2.23,
+        1.52,
+        1.12
+      ],
+      "speed_carbon": [
+        8.78,
+        5.96,
+        4.39
+      ],
+      "capacity": 12.0,
+      "start_time": 10,
+      "start_rent_time": 0,
+      "end_time": 120,
+      "vt": 1
+    },
+    {
+      "id": 17,
+      "name": "OIL11",
+      "rent_day": 0.68,
+      "carbon_day": 0.0,
+      "speedrent": [
+        1.29,
+        0.95,
+        0.68
+      ],
+      "speed_carbon": [
+        6.75,
+        4.99,
+        3.56
+      ],
+      "capacity": 6.0,
+      "start_time": 4,
+      "start_rent_time": 0,
+      "end_time": 120,
+      "vt": 1
+    },
+    {
+      "id": 18,
+      "name": "OIL12",
+      "rent_day": 0.72,
+      "carbon_day": 0.0,
+      "speedrent": [
+        1.39,
+        0.97,
+        0.68
+      ],
+      "speed_carbon": [
+        7.31,
+        5.06,
+        3.56
+      ],
+      "capacity": 7.0,
+      "start_time": 0,
+      "start_rent_time": 0,
+      "end_time": 120,
+      "vt": 1
+    },
+    {
+      "id": 19,
+      "name": "LNG8",
+      "rent_day": 1.22,
+      "carbon_day": 0.0,
+      "speedrent": [
+        1.03,
+        0.76,
+        0.54
+      ],
+      "speed_carbon": [
+        4.39,
+        3.04,
+        2.14
+      ],
+      "capacity": 6.0,
+      "start_time": 33,
+      "start_rent_time": 0,
+      "end_time": 120,
+      "vt": 1
+    },
+    {
+      "id": 20,
+      "name": "OIL14",
+      "rent_day": 1.47,
+      "carbon_day": 0.0,
+      "speedrent": [
+        2.75,
+        1.89,
+        1.43
+      ],
+      "speed_carbon": [
+        14.44,
+        9.94,
+        7.5
+      ],
+      "capacity": 12.0,
+      "start_time": 10,
+      "start_rent_time": 0,
+      "end_time": 120,
+      "vt": 1
+    },
+    {
+      "id": 21,
+      "name": "LNG9",
+      "rent_day": 2.57,
+      "carbon_day": 0.0,
+      "speedrent": [
+        2.2,
+        1.52,
+        1.14
+      ],
+      "speed_carbon": [
+        8.66,
+        5.96,
+        4.5
+      ],
+      "capacity": 12.0,
+      "start_time": 10,
+      "start_rent_time": 0,
+      "end_time": 120,
+      "vt": 1
+    },
+    {
+      "id": 22,
+      "name": "OIL15",
+      "rent_day": 0.68,
+      "carbon_day": 0.0,
+      "speedrent": [
+        1.25,
+        0.95,
+        0.72
+      ],
+      "speed_carbon": [
+        6.56,
+        4.99,
+        3.75
+      ],
+      "capacity": 6.0,
+      "start_time": 4,
+      "start_rent_time": 0,
+      "end_time": 120,
+      "vt": 1
+    },
+    {
+      "id": 23,
+      "name": "OIL16",
+      "rent_day": 0.68,
+      "carbon_day": 0.0,
+      "speedrent": [
+        1.43,
+        0.97,
+        0.75
+      ],
+      "speed_carbon": [
+        7.5,
+        5.06,
+        3.94
+      ],
+      "capacity": 7.0,
+      "start_time": 0,
+      "start_rent_time": 0,
+      "end_time": 120,
+      "vt": 1
+    },
+    {
+      "id": 24,
+      "name": "LNG10",
+      "rent_day": 1.22,
+      "carbon_day": 0.0,
+      "speedrent": [
+        1.14,
+        0.77,
+        0.6
+      ],
+      "speed_carbon": [
+        4.5,
+        3.04,
+        2.36
+      ],
+      "capacity": 7.0,
+      "start_time": 0,
+      "start_rent_time": 0,
+      "end_time": 120,
+      "vt": 1
+    },
+    {
+      "id": 25,
+      "name": "OIL17",
+      "rent_day": 1.39,
+      "carbon_day": 0.0,
+      "speedrent": [
+        2.72,
+        1.93,
+        1.43
+      ],
+      "speed_carbon": [
+        14.25,
+        10.13,
+        7.5
+      ],
+      "capacity": 12.0,
+      "start_time": 10,
+      "start_rent_time": 0,
+      "end_time": 120,
+      "vt": 1
+    },
+    {
+      "id": 26,
+      "name": "LNG11",
+      "rent_day": 2.44,
+      "carbon_day": 0.0,
+      "speedrent": [
+        2.17,
+        1.54,
+        1.14
+      ],
+      "speed_carbon": [
+        8.55,
+        6.08,
+        4.5
+      ],
+      "capacity": 12.0,
+      "start_time": 10,
+      "start_rent_time": 0,
+      "end_time": 120,
+      "vt": 1
+    },
+    {
+      "id": 27,
+      "name": "OIL18",
+      "rent_day": 0.72,
+      "carbon_day": 0.0,
+      "speedrent": [
+        1.43,
+        0.95,
+        0.72
+      ],
+      "speed_carbon": [
+        7.5,
+        4.99,
+        3.75
+      ],
+      "capacity": 6.0,
+      "start_time": 4,
+      "start_rent_time": 0,
+      "end_time": 120,
+      "vt": 1
+    },
+    {
+      "id": 28,
+      "name": "OIL19",
+      "rent_day": 0.75,
+      "carbon_day": 0.0,
+      "speedrent": [
+        1.43,
+        0.93,
+        0.68
+      ],
+      "speed_carbon": [
+        7.5,
+        4.88,
+        3.56
+      ],
+      "capacity": 7.0,
+      "start_time": 0,
+      "start_rent_time": 0,
+      "end_time": 120,
+      "vt": 1
+    },
+    {
+      "id": 29,
+      "name": "LNG12",
+      "rent_day": 1.35,
+      "carbon_day": 0.0,
+      "speedrent": [
+        1.14,
+        0.74,
+        0.54
+      ],
+      "speed_carbon": [
+        4.5,
+        2.93,
+        2.14
+      ],
+      "capacity": 7.0,
+      "start_time": 0,
+      "start_rent_time": 0,
+      "end_time": 120,
+      "vt": 1
+    },
+    {
+      "id": 30,
+      "name": "OIL20",
+      "rent_day": 1.36,
+      "carbon_day": 0.0,
+      "speedrent": [
+        2.64,
+        1.93,
+        1.43
+      ],
+      "speed_carbon": [
+        13.88,
+        10.13,
+        7.5
+      ],
+      "capacity": 11.0,
+      "start_time": 5,
+      "start_rent_time": 0,
+      "end_time": 120,
+      "vt": 1
+    },
+    {
+      "id": 31,
+      "name": "LNG13",
+      "rent_day": 2.38,
+      "carbon_day": 0.0,
+      "speedrent": [
+        2.12,
+        1.54,
+        1.14
+      ],
+      "speed_carbon": [
+        8.33,
+        6.08,
+        4.5
+      ],
+      "capacity": 11.0,
+      "start_time": 5,
+      "start_rent_time": 0,
+      "end_time": 120,
+      "vt": 1
+    },
+    {
+      "id": 32,
+      "name": "OIL21",
+      "rent_day": 0.54,
+      "carbon_day": 0.0,
+      "speedrent": [
+        1.25,
+        0.86,
+        0.68
+      ],
+      "speed_carbon": [
+        6.56,
+        4.5,
+        3.56
+      ],
+      "capacity": 5.0,
+      "start_time": 20,
+      "start_rent_time": 0,
+      "end_time": 120,
+      "vt": 1
+    },
+    {
+      "id": 33,
+      "name": "LNG14",
+      "rent_day": 0.97,
+      "carbon_day": 0.0,
+      "speedrent": [
+        1.0,
+        0.69,
+        0.54
+      ],
+      "speed_carbon": [
+        3.94,
+        2.7,
+        2.14
+      ],
+      "capacity": 5.0,
+      "start_time": 20,
+      "start_rent_time": 0,
+      "end_time": 120,
+      "vt": 1
+    },
+    {
+      "id": 34,
+      "name": "OIL22",
+      "rent_day": 0.68,
+      "carbon_day": 0.0,
+      "speedrent": [
+        1.39,
+        0.95,
+        0.72
+      ],
+      "speed_carbon": [
+        7.31,
+        4.99,
+        3.75
+      ],
+      "capacity": 6.0,
+      "start_time": 37,
+      "start_rent_time": 0,
+      "end_time": 120,
+      "vt": 1
+    },
+    {
+      "id": 35,
+      "name": "OIL23",
+      "rent_day": 1.43,
+      "carbon_day": 0.0,
+      "speedrent": [
+        2.75,
+        1.89,
+        1.39
+      ],
+      "speed_carbon": [
+        14.44,
+        9.94,
+        7.31
+      ],
+      "capacity": 12.0,
+      "start_time": 20,
+      "start_rent_time": 0,
+      "end_time": 120,
+      "vt": 1
+    },
+    {
+      "id": 36,
+      "name": "LNG15",
+      "rent_day": 2.57,
+      "carbon_day": 0.0,
+      "speedrent": [
+        2.2,
+        1.52,
+        1.12
+      ],
+      "speed_carbon": [
+        8.66,
+        5.96,
+        4.39
+      ],
+      "capacity": 12.0,
+      "start_time": 10,
+      "start_rent_time": 0,
+      "end_time": 120,
+      "vt": 1
+    },
+    {
+      "id": 37,
+      "name": "OIL24",
+      "rent_day": 0.68,
+      "carbon_day": 0.0,
+      "speedrent": [
+        1.29,
+        0.97,
+        0.68
+      ],
+      "speed_carbon": [
+        6.75,
+        5.06,
+        3.56
+      ],
+      "capacity": 6.0,
+      "start_time": 10,
+      "start_rent_time": 0,
+      "end_time": 120,
+      "vt": 1
+    },
+    {
+      "id": 38,
+      "name": "OIL25",
+      "rent_day": 0.79,
+      "carbon_day": 0.0,
+      "speedrent": [
+        1.43,
+        0.98,
+        0.72
+      ],
+      "speed_carbon": [
+        7.5,
+        5.16,
+        3.75
+      ],
+      "capacity": 7.0,
+      "start_time": 0,
+      "start_rent_time": 0,
+      "end_time": 120,
+      "vt": 1
+    },
+    {
+      "id": 39,
+      "name": "LNG16",
+      "rent_day": 1.42,
+      "carbon_day": 0.0,
+      "speedrent": [
+        1.14,
+        0.79,
+        0.57
+      ],
+      "speed_carbon": [
+        4.5,
+        3.09,
+        2.25
+      ],
+      "capacity": 7.0,
+      "start_time": 0,
+      "start_rent_time": 0,
+      "end_time": 120,
+      "vt": 1
+    }
+  ],
+  "ports": [
+    {
+      "id": 0,
+      "name": "沙A",
+      "berth_count": 1
+    },
+    {
+      "id": 1,
+      "name": "沙C",
+      "berth_count": 1
+    },
+    {
+      "id": 2,
+      "name": "黄埔",
+      "berth_count": 1
+    },
+    {
+      "id": 3,
+      "name": "珠海",
+      "berth_count": 1
+    },
+    {
+      "id": 4,
+      "name": "金湾",
+      "berth_count": 1
+    },
+    {
+      "id": 5,
+      "name": "汕尾",
+      "berth_count": 1
+    },
+    {
+      "id": 6,
+      "name": "惠来",
+      "berth_count": 1
+    },
+    {
+      "id": 7,
+      "name": "茂名",
+      "berth_count": 1
+    }
+  ],
+  "params": {
+    "mission_count": 32,
+    "vessel_count": 40,
+    "port_count": 8,
+    "horizon_length": 120,
+    "v1_cnt": 0,
+    "v2_cnt": 40,
+    "speed_count": 3,
+    "load_berth_count": 4,
+    "carbon_price": 0.0,
+    "cal_flag": 0,
+    "use_robust_charter": true,
+    "delta_sail_out": [],
+    "delta_sail_in": [],
+    "carbon_piecewise": 0,
+    "carbon_tiers": [],
+    "carbon_caps": [],
+    "fsru_enable": true,
+    "fsru_bucket_hours": 32,
+    "fsru_bucket_count": 4,
+    "fsru_bucket_edges": [
+      0,
+      32,
+      64,
+      96,
+      120
+    ],
+    "fsru_Rmax": 40.0,
+    "fsru_I0": 2.0,
+    "fsru_Imax": 30.0,
+    "fsru_S": [
+      5.0,
+      6.0,
+      5.0,
+      6.0
+    ],
+    "fsru": {
+      "enable": true,
+      "bucket_hours": 32,
+      "bucket_count": 4,
+      "bucket_edges": [
+        0,
+        32,
+        64,
+        96,
+        120
+      ],
+      "Rmax": 40.0,
+      "I0": 2.0,
+      "Imax": 30.0,
+      "S": [
+        5.0,
+        6.0,
+        5.0,
+        6.0
+      ]
+    }
+  },
+  "meta": {
+    "robust": {
+      "use_robust_charter": true,
+      "delta_sail_out": [],
+      "delta_sail_in": []
+    },
+    "fsru": {
+      "note": "Buckets 32h; Rmax=40.0 qty/hour; I0=2.0; Imax=30.0; S=[5.0, 6.0, 5.0, 6.0]",
+      "ablation_hint": "For ablation A (without FSRU), set fsru_enable=false or set Rmax/I0/sum(S) very large."
+    }
+  }
+}

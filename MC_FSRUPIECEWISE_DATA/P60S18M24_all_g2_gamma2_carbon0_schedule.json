@@ -1,0 +1,1422 @@
+{
+  "meta": {
+    "tag": "P60S18M24_all_g2",
+    "gamma": 2.0,
+    "carbon": 0.0,
+    "speed_count": 3,
+    "input": "frsu_PieceWise_data\\P60S18M24.json",
+    "runtime_sec": 3823.08158326149
+  },
+  "schedules": [
+    {
+      "x": 1.0,
+      "vessel": {
+        "id": 14,
+        "name": "OIL9",
+        "type": "rent",
+        "start_time": 17,
+        "charter_start_time": 17.0,
+        "rent_day": 1.29
+      },
+      "missions": [
+        {
+          "mission_id": 1,
+          "unload_port_id": 0,
+          "stages": [
+            {
+              "type": "load_op",
+              "start": 17.0,
+              "end": 20.0,
+              "duration": 3,
+              "stage_cost_rent": 3.87,
+              "stage_cost_ops": 0.0,
+              "stage_cost_carbon": 0.0,
+              "stage_cost_total": 3.87
+            },
+            {
+              "type": "sail_to_unload",
+              "start": 20.0,
+              "end": 25.0,
+              "duration": 5,
+              "speed_index": 0,
+              "speed_tier": "high",
+              "speed_label": "High Speed",
+              "sailing_cost": 12.85,
+              "sailing_emission": 67.5,
+              "sailing_carbon_cost": 0.0,
+              "stage_cost_rent": 6.45,
+              "stage_cost_ops": 12.85,
+              "stage_cost_carbon": 0.0,
+              "stage_cost_total": 19.3,
+              "bp_rate": 2.57
+            },
+            {
+              "type": "unload_op",
+              "start": 25.0,
+              "end": 27.0,
+              "duration": 2,
+              "stage_cost_rent": 2.58,
+              "stage_cost_ops": 0.0,
+              "stage_cost_carbon": 0.0,
+              "stage_cost_total": 2.58
+            },
+            {
+              "type": "sail_return",
+              "start": 27.0,
+              "end": 32.0,
+              "duration": 5,
+              "speed_index": 0,
+              "speed_tier": "high",
+              "speed_label": "High Speed",
+              "sailing_cost": 12.85,
+              "sailing_emission": 67.5,
+              "sailing_carbon_cost": 0.0,
+              "stage_cost_rent": 6.45,
+              "stage_cost_ops": 12.85,
+              "stage_cost_carbon": 0.0,
+              "stage_cost_total": 19.3,
+              "bp_rate": 2.57
+            }
+          ]
+        },
+        {
+          "mission_id": 18,
+          "unload_port_id": 5,
+          "stages": [
+            {
+              "type": "load_op",
+              "start": 32.0,
+              "end": 35.0,
+              "duration": 3,
+              "stage_cost_rent": 3.87,
+              "stage_cost_ops": 0.0,
+              "stage_cost_carbon": 0.0,
+              "stage_cost_total": 3.87
+            },
+            {
+              "type": "sail_to_unload",
+              "start": 35.0,
+              "end": 42.0,
+              "duration": 7,
+              "speed_index": 0,
+              "speed_tier": "high",
+              "speed_label": "High Speed",
+              "sailing_cost": 17.99,
+              "sailing_emission": 94.5,
+              "sailing_carbon_cost": 0.0,
+              "stage_cost_rent": 9.03,
+              "stage_cost_ops": 17.99,
+              "stage_cost_carbon": 0.0,
+              "stage_cost_total": 27.02,
+              "bp_rate": 2.57
+            },
+            {
+              "type": "unload_op",
+              "start": 42.0,
+              "end": 43.0,
+              "duration": 1,
+              "stage_cost_rent": 1.29,
+              "stage_cost_ops": 0.0,
+              "stage_cost_carbon": 0.0,
+              "stage_cost_total": 1.29
+            },
+            {
+              "type": "sail_return",
+              "start": 43.0,
+              "end": 50.0,
+              "duration": 7,
+              "speed_index": 0,
+              "speed_tier": "high",
+              "speed_label": "High Speed",
+              "sailing_cost": 17.99,
+              "sailing_emission": 94.5,
+              "sailing_carbon_cost": 0.0,
+              "stage_cost_rent": 9.03,
+              "stage_cost_ops": 17.99,
+              "stage_cost_carbon": 0.0,
+              "stage_cost_total": 27.02,
+              "bp_rate": 2.57
+            }
+          ]
+        }
+      ],
+      "summary": {
+        "total_cost": 112.506,
+        "total_emission": 324.0,
+        "total_carbon_cost": 0.0,
+        "hire_cost": 11.61,
+        "ops_cost": 61.68,
+        "bp_equiv_sail_cost": 61.68,
+        "ops_cost_new": 61.68,
+        "min_rd_sr_total": 30.96,
+        "identity_epsilon": -30.96
+      },
+      "robust": {
+        "gamma": 2.0,
+        "gamma_sea": 0.0,
+        "gamma_port": 0.0,
+        "delta_ht1": 0.0,
+        "delta_ht2": 0.0,
+        "delta_rt1": 0.0,
+        "delta_rt2": 0.0,
+        "nominal_time": 50,
+        "robust_time": 56,
+        "robust_cost": 112.506,
+        "T_nom_span": 33,
+        "T_rob_span": 39,
+        "robust_extra_time": 6.4,
+        "cost_robust_uplift": 8.256,
+        "sea_budget": {
+          "overhead": 3.2,
+          "k": 2,
+          "frac": 0.0,
+          "next_best": 1.6,
+          "sum_top": 3.2,
+          "count": 2
+        },
+        "port_budget": {
+          "overhead": 3.2,
+          "k": 2,
+          "frac": 0.0,
+          "next_best": 0.8,
+          "sum_top": 3.2,
+          "count": 2
+        },
+        "use_robust_charter": true
+      }
+    },
+    {
+      "x": 1.0,
+      "vessel": {
+        "id": 8,
+        "name": "OIL6",
+        "type": "rent",
+        "start_time": 19,
+        "charter_start_time": 19.0,
+        "rent_day": 1.29
+      },
+      "missions": [
+        {
+          "mission_id": 5,
+          "unload_port_id": 0,
+          "stages": [
+            {
+              "type": "load_op",
+              "start": 19.0,
+              "end": 22.0,
+              "duration": 3,
+              "stage_cost_rent": 3.87,
+              "stage_cost_ops": 0.0,
+              "stage_cost_carbon": 0.0,
+              "stage_cost_total": 3.87
+            },
+            {
+              "type": "sail_to_unload",
+              "start": 22.0,
+              "end": 27.0,
+              "duration": 5,
+              "speed_index": 0,
+              "speed_tier": "high",
+              "speed_label": "High Speed",
+              "sailing_cost": 13.95,
+              "sailing_emission": 73.15,
+              "sailing_carbon_cost": 0.0,
+              "stage_cost_rent": 6.45,
+              "stage_cost_ops": 13.95,
+              "stage_cost_carbon": 0.0,
+              "stage_cost_total": 20.4,
+              "bp_rate": 2.79
+            },
+            {
+              "type": "unload_op",
+              "start": 27.0,
+              "end": 29.0,
+              "duration": 2,
+              "stage_cost_rent": 2.58,
+              "stage_cost_ops": 0.0,
+              "stage_cost_carbon": 0.0,
+              "stage_cost_total": 2.58
+            },
+            {
+              "type": "sail_return",
+              "start": 29.0,
+              "end": 34.0,
+              "duration": 5,
+              "speed_index": 0,
+              "speed_tier": "high",
+              "speed_label": "High Speed",
+              "sailing_cost": 13.95,
+              "sailing_emission": 73.15,
+              "sailing_carbon_cost": 0.0,
+              "stage_cost_rent": 6.45,
+              "stage_cost_ops": 13.95,
+              "stage_cost_carbon": 0.0,
+              "stage_cost_total": 20.4,
+              "bp_rate": 2.79
+            }
+          ]
+        },
+        {
+          "mission_id": 22,
+          "unload_port_id": 5,
+          "stages": [
+            {
+              "type": "load_op",
+              "start": 34.0,
+              "end": 37.0,
+              "duration": 3,
+              "stage_cost_rent": 3.87,
+              "stage_cost_ops": 0.0,
+              "stage_cost_carbon": 0.0,
+              "stage_cost_total": 3.87
+            },
+            {
+              "type": "sail_to_unload",
+              "start": 37.0,
+              "end": 44.0,
+              "duration": 7,
+              "speed_index": 0,
+              "speed_tier": "high",
+              "speed_label": "High Speed",
+              "sailing_cost": 19.53,
+              "sailing_emission": 102.41000000000001,
+              "sailing_carbon_cost": 0.0,
+              "stage_cost_rent": 9.03,
+              "stage_cost_ops": 19.53,
+              "stage_cost_carbon": 0.0,
+              "stage_cost_total": 28.56,
+              "bp_rate": 2.79
+            },
+            {
+              "type": "unload_op",
+              "start": 44.0,
+              "end": 45.0,
+              "duration": 1,
+              "stage_cost_rent": 1.29,
+              "stage_cost_ops": 0.0,
+              "stage_cost_carbon": 0.0,
+              "stage_cost_total": 1.29
+            },
+            {
+              "type": "sail_return",
+              "start": 45.0,
+              "end": 52.0,
+              "duration": 7,
+              "speed_index": 0,
+              "speed_tier": "high",
+              "speed_label": "High Speed",
+              "sailing_cost": 19.53,
+              "sailing_emission": 102.41000000000001,
+              "sailing_carbon_cost": 0.0,
+              "stage_cost_rent": 9.03,
+              "stage_cost_ops": 19.53,
+              "stage_cost_carbon": 0.0,
+              "stage_cost_total": 28.56,
+              "bp_rate": 2.79
+            }
+          ]
+        }
+      ],
+      "summary": {
+        "total_cost": 117.78600000000002,
+        "total_emission": 351.12000000000006,
+        "total_carbon_cost": 0.0,
+        "hire_cost": 11.61,
+        "ops_cost": 66.96,
+        "bp_equiv_sail_cost": 66.96,
+        "ops_cost_new": 66.96,
+        "min_rd_sr_total": 30.96,
+        "identity_epsilon": -30.96
+      },
+      "robust": {
+        "gamma": 2.0,
+        "gamma_sea": 0.0,
+        "gamma_port": 0.0,
+        "delta_ht1": 0.0,
+        "delta_ht2": 0.0,
+        "delta_rt1": 0.0,
+        "delta_rt2": 0.0,
+        "nominal_time": 52,
+        "robust_time": 58,
+        "robust_cost": 117.78600000000002,
+        "T_nom_span": 33,
+        "T_rob_span": 39,
+        "robust_extra_time": 6.4,
+        "cost_robust_uplift": 8.256,
+        "sea_budget": {
+          "overhead": 3.2,
+          "k": 2,
+          "frac": 0.0,
+          "next_best": 1.6,
+          "sum_top": 3.2,
+          "count": 2
+        },
+        "port_budget": {
+          "overhead": 3.2,
+          "k": 2,
+          "frac": 0.0,
+          "next_best": 0.8,
+          "sum_top": 3.2,
+          "count": 2
+        },
+        "use_robust_charter": true
+      }
+    },
+    {
+      "x": 1.0,
+      "vessel": {
+        "id": 34,
+        "name": "OIL22",
+        "type": "rent",
+        "start_time": 19,
+        "charter_start_time": 19.0,
+        "rent_day": 1.36
+      },
+      "missions": [
+        {
+          "mission_id": 9,
+          "unload_port_id": 2,
+          "stages": [
+            {
+              "type": "load_op",
+              "start": 19.0,
+              "end": 22.0,
+              "duration": 3,
+              "stage_cost_rent": 4.08,
+              "stage_cost_ops": 0.0,
+              "stage_cost_carbon": 0.0,
+              "stage_cost_total": 4.08
+            },
+            {
+              "type": "sail_to_unload",
+              "start": 22.0,
+              "end": 27.0,
+              "duration": 5,
+              "speed_index": 0,
+              "speed_tier": "high",
+              "speed_label": "High Speed",
+              "sailing_cost": 13.95,
+              "sailing_emission": 73.15,
+              "sailing_carbon_cost": 0.0,
+              "stage_cost_rent": 6.8,
+              "stage_cost_ops": 13.95,
+              "stage_cost_carbon": 0.0,
+              "stage_cost_total": 20.75,
+              "bp_rate": 2.79
+            },
+            {
+              "type": "unload_op",
+              "start": 27.0,
+              "end": 29.0,
+              "duration": 2,
+              "stage_cost_rent": 2.72,
+              "stage_cost_ops": 0.0,
+              "stage_cost_carbon": 0.0,
+              "stage_cost_total": 2.72
+            },
+            {
+              "type": "sail_return",
+              "start": 29.0,
+              "end": 34.0,
+              "duration": 5,
+              "speed_index": 0,
+              "speed_tier": "high",
+              "speed_label": "High Speed",
+              "sailing_cost": 13.95,
+              "sailing_emission": 73.15,
+              "sailing_carbon_cost": 0.0,
+              "stage_cost_rent": 6.8,
+              "stage_cost_ops": 13.95,
+              "stage_cost_carbon": 0.0,
+              "stage_cost_total": 20.75,
+              "bp_rate": 2.79
+            }
+          ]
+        },
+        {
+          "mission_id": 6,
+          "unload_port_id": 1,
+          "stages": [
+            {
+              "type": "load_op",
+              "start": 34.0,
+              "end": 37.0,
+              "duration": 3,
+              "stage_cost_rent": 4.08,
+              "stage_cost_ops": 0.0,
+              "stage_cost_carbon": 0.0,
+              "stage_cost_total": 4.08
+            },
+            {
+              "type": "sail_to_unload",
+              "start": 37.0,
+              "end": 44.0,
+              "duration": 7,
+              "speed_index": 0,
+              "speed_tier": "high",
+              "speed_label": "High Speed",
+              "sailing_cost": 19.53,
+              "sailing_emission": 102.41000000000001,
+              "sailing_carbon_cost": 0.0,
+              "stage_cost_rent": 9.52,
+              "stage_cost_ops": 19.53,
+              "stage_cost_carbon": 0.0,
+              "stage_cost_total": 29.05,
+              "bp_rate": 2.79
+            },
+            {
+              "type": "unload_op",
+              "start": 44.0,
+              "end": 45.0,
+              "duration": 1,
+              "stage_cost_rent": 1.36,
+              "stage_cost_ops": 0.0,
+              "stage_cost_carbon": 0.0,
+              "stage_cost_total": 1.36
+            },
+            {
+              "type": "sail_return",
+              "start": 45.0,
+              "end": 52.0,
+              "duration": 7,
+              "speed_index": 0,
+              "speed_tier": "high",
+              "speed_label": "High Speed",
+              "sailing_cost": 19.53,
+              "sailing_emission": 102.41000000000001,
+              "sailing_carbon_cost": 0.0,
+              "stage_cost_rent": 9.52,
+              "stage_cost_ops": 19.53,
+              "stage_cost_carbon": 0.0,
+              "stage_cost_total": 29.05,
+              "bp_rate": 2.79
+            }
+          ]
+        }
+      ],
+      "summary": {
+        "total_cost": 120.54399999999998,
+        "total_emission": 351.12000000000006,
+        "total_carbon_cost": 0.0,
+        "hire_cost": 12.24,
+        "ops_cost": 66.96,
+        "bp_equiv_sail_cost": 66.96,
+        "ops_cost_new": 66.96,
+        "min_rd_sr_total": 32.64,
+        "identity_epsilon": -32.64
+      },
+      "robust": {
+        "gamma": 2.0,
+        "gamma_sea": 0.0,
+        "gamma_port": 0.0,
+        "delta_ht1": 0.0,
+        "delta_ht2": 0.0,
+        "delta_rt1": 0.0,
+        "delta_rt2": 0.0,
+        "nominal_time": 52,
+        "robust_time": 58,
+        "robust_cost": 120.54399999999998,
+        "T_nom_span": 33,
+        "T_rob_span": 39,
+        "robust_extra_time": 6.4,
+        "cost_robust_uplift": 8.704,
+        "sea_budget": {
+          "overhead": 3.2,
+          "k": 2,
+          "frac": 0.0,
+          "next_best": 1.6,
+          "sum_top": 3.2,
+          "count": 2
+        },
+        "port_budget": {
+          "overhead": 3.2,
+          "k": 2,
+          "frac": 0.0,
+          "next_best": 0.8,
+          "sum_top": 3.2,
+          "count": 2
+        },
+        "use_robust_charter": true
+      }
+    },
+    {
+      "x": 1.0,
+      "vessel": {
+        "id": 7,
+        "name": "OIL5",
+        "type": "rent",
+        "start_time": 10,
+        "charter_start_time": 13.0,
+        "rent_day": 1.15
+      },
+      "missions": [
+        {
+          "mission_id": 17,
+          "unload_port_id": 4,
+          "stages": [
+            {
+              "type": "load_op",
+              "start": 13.0,
+              "end": 16.0,
+              "duration": 3,
+              "stage_cost_rent": 3.45,
+              "stage_cost_ops": 0.0,
+              "stage_cost_carbon": 0.0,
+              "stage_cost_total": 3.45
+            },
+            {
+              "type": "sail_to_unload",
+              "start": 16.0,
+              "end": 21.0,
+              "duration": 5,
+              "speed_index": 0,
+              "speed_tier": "high",
+              "speed_label": "High Speed",
+              "sailing_cost": 12.5,
+              "sailing_emission": 65.65,
+              "sailing_carbon_cost": 0.0,
+              "stage_cost_rent": 5.75,
+              "stage_cost_ops": 12.5,
+              "stage_cost_carbon": 0.0,
+              "stage_cost_total": 18.25,
+              "bp_rate": 2.5
+            },
+            {
+              "type": "unload_op",
+              "start": 21.0,
+              "end": 23.0,
+              "duration": 2,
+              "stage_cost_rent": 2.3,
+              "stage_cost_ops": 0.0,
+              "stage_cost_carbon": 0.0,
+              "stage_cost_total": 2.3
+            },
+            {
+              "type": "sail_return",
+              "start": 23.0,
+              "end": 28.0,
+              "duration": 5,
+              "speed_index": 0,
+              "speed_tier": "high",
+              "speed_label": "High Speed",
+              "sailing_cost": 12.5,
+              "sailing_emission": 65.65,
+              "sailing_carbon_cost": 0.0,
+              "stage_cost_rent": 5.75,
+              "stage_cost_ops": 12.5,
+              "stage_cost_carbon": 0.0,
+              "stage_cost_total": 18.25,
+              "bp_rate": 2.5
+            }
+          ]
+        }
+      ],
+      "summary": {
+        "total_cost": 48.69,
+        "total_emission": 131.3,
+        "total_carbon_cost": 0.0,
+        "hire_cost": 5.75,
+        "ops_cost": 25.0,
+        "bp_equiv_sail_cost": 25.0,
+        "ops_cost_new": 25.0,
+        "min_rd_sr_total": 11.5,
+        "identity_epsilon": -11.5
+      },
+      "robust": {
+        "gamma": 2.0,
+        "gamma_sea": 0.0,
+        "gamma_port": 0.0,
+        "delta_ht1": 0.0,
+        "delta_ht2": 0.0,
+        "delta_rt1": 0.0,
+        "delta_rt2": 0.0,
+        "nominal_time": 28,
+        "robust_time": 33,
+        "robust_cost": 48.69,
+        "T_nom_span": 15,
+        "T_rob_span": 20,
+        "robust_extra_time": 5.6000000000000005,
+        "cost_robust_uplift": 6.44,
+        "sea_budget": {
+          "overhead": 3.2,
+          "k": 2,
+          "frac": 0.0,
+          "next_best": 0.0,
+          "sum_top": 3.2,
+          "count": 2
+        },
+        "port_budget": {
+          "overhead": 2.4000000000000004,
+          "k": 2,
+          "frac": 0.0,
+          "next_best": 0.0,
+          "sum_top": 2.4000000000000004,
+          "count": 2
+        },
+        "use_robust_charter": true
+      }
+    },
+    {
+      "x": 1.0,
+      "vessel": {
+        "id": 12,
+        "name": "OIL8",
+        "type": "rent",
+        "start_time": 9,
+        "charter_start_time": 30.0,
+        "rent_day": 1.07
+      },
+      "missions": [
+        {
+          "mission_id": 2,
+          "unload_port_id": 1,
+          "stages": [
+            {
+              "type": "load_op",
+              "start": 30.0,
+              "end": 33.0,
+              "duration": 3,
+              "stage_cost_rent": 3.21,
+              "stage_cost_ops": 0.0,
+              "stage_cost_carbon": 0.0,
+              "stage_cost_total": 3.21
+            },
+            {
+              "type": "sail_to_unload",
+              "start": 33.0,
+              "end": 40.0,
+              "duration": 7,
+              "speed_index": 0,
+              "speed_tier": "high",
+              "speed_label": "High Speed",
+              "sailing_cost": 17.5,
+              "sailing_emission": 91.91000000000001,
+              "sailing_carbon_cost": 0.0,
+              "stage_cost_rent": 7.49,
+              "stage_cost_ops": 17.5,
+              "stage_cost_carbon": 0.0,
+              "stage_cost_total": 24.99,
+              "bp_rate": 2.5
+            },
+            {
+              "type": "unload_op",
+              "start": 40.0,
+              "end": 41.0,
+              "duration": 1,
+              "stage_cost_rent": 1.07,
+              "stage_cost_ops": 0.0,
+              "stage_cost_carbon": 0.0,
+              "stage_cost_total": 1.07
+            },
+            {
+              "type": "sail_return",
+              "start": 41.0,
+              "end": 48.0,
+              "duration": 7,
+              "speed_index": 0,
+              "speed_tier": "high",
+              "speed_label": "High Speed",
+              "sailing_cost": 17.5,
+              "sailing_emission": 91.91000000000001,
+              "sailing_carbon_cost": 0.0,
+              "stage_cost_rent": 7.49,
+              "stage_cost_ops": 17.5,
+              "stage_cost_carbon": 0.0,
+              "stage_cost_total": 24.99,
+              "bp_rate": 2.5
+            }
+          ]
+        }
+      ],
+      "summary": {
+        "total_cost": 60.25200000000001,
+        "total_emission": 183.82000000000002,
+        "total_carbon_cost": 0.0,
+        "hire_cost": 4.28,
+        "ops_cost": 35.0,
+        "bp_equiv_sail_cost": 35.0,
+        "ops_cost_new": 35.0,
+        "min_rd_sr_total": 14.98,
+        "identity_epsilon": -14.98
+      },
+      "robust": {
+        "gamma": 2.0,
+        "gamma_sea": 0.0,
+        "gamma_port": 0.0,
+        "delta_ht1": 0.0,
+        "delta_ht2": 0.0,
+        "delta_rt1": 0.0,
+        "delta_rt2": 0.0,
+        "nominal_time": 48,
+        "robust_time": 53,
+        "robust_cost": 60.25200000000001,
+        "T_nom_span": 18,
+        "T_rob_span": 23,
+        "robust_extra_time": 5.6000000000000005,
+        "cost_robust_uplift": 5.992000000000001,
+        "sea_budget": {
+          "overhead": 3.2,
+          "k": 2,
+          "frac": 0.0,
+          "next_best": 0.0,
+          "sum_top": 3.2,
+          "count": 2
+        },
+        "port_budget": {
+          "overhead": 2.4000000000000004,
+          "k": 2,
+          "frac": 0.0,
+          "next_best": 0.0,
+          "sum_top": 2.4000000000000004,
+          "count": 2
+        },
+        "use_robust_charter": true
+      }
+    },
+    {
+      "x": 1.0,
+      "vessel": {
+        "id": 22,
+        "name": "OIL15",
+        "type": "rent",
+        "start_time": 2,
+        "charter_start_time": 12.0,
+        "rent_day": 1.36
+      },
+      "missions": [
+        {
+          "mission_id": 13,
+          "unload_port_id": 2,
+          "stages": [
+            {
+              "type": "load_op",
+              "start": 12.0,
+              "end": 15.0,
+              "duration": 3,
+              "stage_cost_rent": 4.08,
+              "stage_cost_ops": 0.0,
+              "stage_cost_carbon": 0.0,
+              "stage_cost_total": 4.08
+            },
+            {
+              "type": "sail_to_unload",
+              "start": 15.0,
+              "end": 20.0,
+              "duration": 5,
+              "speed_index": 0,
+              "speed_tier": "high",
+              "speed_label": "High Speed",
+              "sailing_cost": 12.5,
+              "sailing_emission": 65.65,
+              "sailing_carbon_cost": 0.0,
+              "stage_cost_rent": 6.8,
+              "stage_cost_ops": 12.5,
+              "stage_cost_carbon": 0.0,
+              "stage_cost_total": 19.3,
+              "bp_rate": 2.5
+            },
+            {
+              "type": "unload_op",
+              "start": 20.0,
+              "end": 22.0,
+              "duration": 2,
+              "stage_cost_rent": 2.72,
+              "stage_cost_ops": 0.0,
+              "stage_cost_carbon": 0.0,
+              "stage_cost_total": 2.72
+            },
+            {
+              "type": "sail_return",
+              "start": 22.0,
+              "end": 27.0,
+              "duration": 5,
+              "speed_index": 0,
+              "speed_tier": "high",
+              "speed_label": "High Speed",
+              "sailing_cost": 12.5,
+              "sailing_emission": 65.65,
+              "sailing_carbon_cost": 0.0,
+              "stage_cost_rent": 6.8,
+              "stage_cost_ops": 12.5,
+              "stage_cost_carbon": 0.0,
+              "stage_cost_total": 19.3,
+              "bp_rate": 2.5
+            }
+          ]
+        }
+      ],
+      "summary": {
+        "total_cost": 53.01599999999999,
+        "total_emission": 131.3,
+        "total_carbon_cost": 0.0,
+        "hire_cost": 6.8,
+        "ops_cost": 25.0,
+        "bp_equiv_sail_cost": 25.0,
+        "ops_cost_new": 25.0,
+        "min_rd_sr_total": 13.6,
+        "identity_epsilon": -13.6
+      },
+      "robust": {
+        "gamma": 2.0,
+        "gamma_sea": 0.0,
+        "gamma_port": 0.0,
+        "delta_ht1": 0.0,
+        "delta_ht2": 0.0,
+        "delta_rt1": 0.0,
+        "delta_rt2": 0.0,
+        "nominal_time": 27,
+        "robust_time": 32,
+        "robust_cost": 53.01599999999999,
+        "T_nom_span": 15,
+        "T_rob_span": 20,
+        "robust_extra_time": 5.6000000000000005,
+        "cost_robust_uplift": 7.616000000000001,
+        "sea_budget": {
+          "overhead": 3.2,
+          "k": 2,
+          "frac": 0.0,
+          "next_best": 0.0,
+          "sum_top": 3.2,
+          "count": 2
+        },
+        "port_budget": {
+          "overhead": 2.4000000000000004,
+          "k": 2,
+          "frac": 0.0,
+          "next_best": 0.0,
+          "sum_top": 2.4000000000000004,
+          "count": 2
+        },
+        "use_robust_charter": true
+      }
+    },
+    {
+      "x": 1.0,
+      "vessel": {
+        "id": 32,
+        "name": "OIL21",
+        "type": "rent",
+        "start_time": 10,
+        "charter_start_time": 32.0,
+        "rent_day": 1.07
+      },
+      "missions": [
+        {
+          "mission_id": 14,
+          "unload_port_id": 3,
+          "stages": [
+            {
+              "type": "load_op",
+              "start": 32.0,
+              "end": 35.0,
+              "duration": 3,
+              "stage_cost_rent": 3.21,
+              "stage_cost_ops": 0.0,
+              "stage_cost_carbon": 0.0,
+              "stage_cost_total": 3.21
+            },
+            {
+              "type": "sail_to_unload",
+              "start": 35.0,
+              "end": 42.0,
+              "duration": 7,
+              "speed_index": 0,
+              "speed_tier": "high",
+              "speed_label": "High Speed",
+              "sailing_cost": 17.5,
+              "sailing_emission": 91.91000000000001,
+              "sailing_carbon_cost": 0.0,
+              "stage_cost_rent": 7.49,
+              "stage_cost_ops": 17.5,
+              "stage_cost_carbon": 0.0,
+              "stage_cost_total": 24.99,
+              "bp_rate": 2.5
+            },
+            {
+              "type": "unload_op",
+              "start": 42.0,
+              "end": 43.0,
+              "duration": 1,
+              "stage_cost_rent": 1.07,
+              "stage_cost_ops": 0.0,
+              "stage_cost_carbon": 0.0,
+              "stage_cost_total": 1.07
+            },
+            {
+              "type": "sail_return",
+              "start": 43.0,
+              "end": 50.0,
+              "duration": 7,
+              "speed_index": 0,
+              "speed_tier": "high",
+              "speed_label": "High Speed",
+              "sailing_cost": 17.5,
+              "sailing_emission": 91.91000000000001,
+              "sailing_carbon_cost": 0.0,
+              "stage_cost_rent": 7.49,
+              "stage_cost_ops": 17.5,
+              "stage_cost_carbon": 0.0,
+              "stage_cost_total": 24.99,
+              "bp_rate": 2.5
+            }
+          ]
+        }
+      ],
+      "summary": {
+        "total_cost": 60.25200000000001,
+        "total_emission": 183.82000000000002,
+        "total_carbon_cost": 0.0,
+        "hire_cost": 4.28,
+        "ops_cost": 35.0,
+        "bp_equiv_sail_cost": 35.0,
+        "ops_cost_new": 35.0,
+        "min_rd_sr_total": 14.98,
+        "identity_epsilon": -14.98
+      },
+      "robust": {
+        "gamma": 2.0,
+        "gamma_sea": 0.0,
+        "gamma_port": 0.0,
+        "delta_ht1": 0.0,
+        "delta_ht2": 0.0,
+        "delta_rt1": 0.0,
+        "delta_rt2": 0.0,
+        "nominal_time": 50,
+        "robust_time": 55,
+        "robust_cost": 60.25200000000001,
+        "T_nom_span": 18,
+        "T_rob_span": 23,
+        "robust_extra_time": 5.6000000000000005,
+        "cost_robust_uplift": 5.992000000000001,
+        "sea_budget": {
+          "overhead": 3.2,
+          "k": 2,
+          "frac": 0.0,
+          "next_best": 0.0,
+          "sum_top": 3.2,
+          "count": 2
+        },
+        "port_budget": {
+          "overhead": 2.4000000000000004,
+          "k": 2,
+          "frac": 0.0,
+          "next_best": 0.0,
+          "sum_top": 2.4000000000000004,
+          "count": 2
+        },
+        "use_robust_charter": true
+      }
+    },
+    {
+      "x": 1.0,
+      "vessel": {
+        "id": 37,
+        "name": "OIL24",
+        "type": "rent",
+        "start_time": 5,
+        "charter_start_time": 5.0,
+        "rent_day": 1.36
+      },
+      "missions": [
+        {
+          "mission_id": 21,
+          "unload_port_id": 4,
+          "stages": [
+            {
+              "type": "load_op",
+              "start": 5.0,
+              "end": 8.0,
+              "duration": 3,
+              "stage_cost_rent": 4.08,
+              "stage_cost_ops": 0.0,
+              "stage_cost_carbon": 0.0,
+              "stage_cost_total": 4.08
+            },
+            {
+              "type": "sail_to_unload",
+              "start": 8.0,
+              "end": 13.0,
+              "duration": 5,
+              "speed_index": 0,
+              "speed_tier": "high",
+              "speed_label": "High Speed",
+              "sailing_cost": 12.85,
+              "sailing_emission": 67.5,
+              "sailing_carbon_cost": 0.0,
+              "stage_cost_rent": 6.8,
+              "stage_cost_ops": 12.85,
+              "stage_cost_carbon": 0.0,
+              "stage_cost_total": 19.65,
+              "bp_rate": 2.57
+            },
+            {
+              "type": "unload_op",
+              "start": 13.0,
+              "end": 15.0,
+              "duration": 2,
+              "stage_cost_rent": 2.72,
+              "stage_cost_ops": 0.0,
+              "stage_cost_carbon": 0.0,
+              "stage_cost_total": 2.72
+            },
+            {
+              "type": "sail_return",
+              "start": 15.0,
+              "end": 20.0,
+              "duration": 5,
+              "speed_index": 0,
+              "speed_tier": "high",
+              "speed_label": "High Speed",
+              "sailing_cost": 12.85,
+              "sailing_emission": 67.5,
+              "sailing_carbon_cost": 0.0,
+              "stage_cost_rent": 6.8,
+              "stage_cost_ops": 12.85,
+              "stage_cost_carbon": 0.0,
+              "stage_cost_total": 19.65,
+              "bp_rate": 2.57
+            }
+          ]
+        },
+        {
+          "mission_id": 10,
+          "unload_port_id": 3,
+          "stages": [
+            {
+              "type": "load_op",
+              "start": 20.0,
+              "end": 23.0,
+              "duration": 3,
+              "stage_cost_rent": 4.08,
+              "stage_cost_ops": 0.0,
+              "stage_cost_carbon": 0.0,
+              "stage_cost_total": 4.08
+            },
+            {
+              "type": "sail_to_unload",
+              "start": 23.0,
+              "end": 30.0,
+              "duration": 7,
+              "speed_index": 0,
+              "speed_tier": "high",
+              "speed_label": "High Speed",
+              "sailing_cost": 17.99,
+              "sailing_emission": 94.5,
+              "sailing_carbon_cost": 0.0,
+              "stage_cost_rent": 9.52,
+              "stage_cost_ops": 17.99,
+              "stage_cost_carbon": 0.0,
+              "stage_cost_total": 27.51,
+              "bp_rate": 2.57
+            },
+            {
+              "type": "unload_op",
+              "start": 30.0,
+              "end": 31.0,
+              "duration": 1,
+              "stage_cost_rent": 1.36,
+              "stage_cost_ops": 0.0,
+              "stage_cost_carbon": 0.0,
+              "stage_cost_total": 1.36
+            },
+            {
+              "type": "sail_return",
+              "start": 31.0,
+              "end": 38.0,
+              "duration": 7,
+              "speed_index": 0,
+              "speed_tier": "high",
+              "speed_label": "High Speed",
+              "sailing_cost": 17.99,
+              "sailing_emission": 94.5,
+              "sailing_carbon_cost": 0.0,
+              "stage_cost_rent": 9.52,
+              "stage_cost_ops": 17.99,
+              "stage_cost_carbon": 0.0,
+              "stage_cost_total": 27.51,
+              "bp_rate": 2.57
+            }
+          ]
+        }
+      ],
+      "summary": {
+        "total_cost": 115.26399999999998,
+        "total_emission": 324.0,
+        "total_carbon_cost": 0.0,
+        "hire_cost": 12.24,
+        "ops_cost": 61.68,
+        "bp_equiv_sail_cost": 61.68,
+        "ops_cost_new": 61.68,
+        "min_rd_sr_total": 32.64,
+        "identity_epsilon": -32.64
+      },
+      "robust": {
+        "gamma": 2.0,
+        "gamma_sea": 0.0,
+        "gamma_port": 0.0,
+        "delta_ht1": 0.0,
+        "delta_ht2": 0.0,
+        "delta_rt1": 0.0,
+        "delta_rt2": 0.0,
+        "nominal_time": 38,
+        "robust_time": 44,
+        "robust_cost": 115.26399999999998,
+        "T_nom_span": 33,
+        "T_rob_span": 39,
+        "robust_extra_time": 6.4,
+        "cost_robust_uplift": 8.704,
+        "sea_budget": {
+          "overhead": 3.2,
+          "k": 2,
+          "frac": 0.0,
+          "next_best": 1.6,
+          "sum_top": 3.2,
+          "count": 2
+        },
+        "port_budget": {
+          "overhead": 3.2,
+          "k": 2,
+          "frac": 0.0,
+          "next_best": 0.8,
+          "sum_top": 3.2,
+          "count": 2
+        },
+        "use_robust_charter": true
+      }
+    },
+    {
+      "x": 1.0,
+      "vessel": {
+        "id": 17,
+        "name": "OIL11",
+        "type": "rent",
+        "start_time": 2,
+        "charter_start_time": 30.0,
+        "rent_day": 1.36
+      },
+      "missions": [
+        {
+          "mission_id": 3,
+          "unload_port_id": 1,
+          "stages": [
+            {
+              "type": "load_op",
+              "start": 30.0,
+              "end": 34.0,
+              "duration": 4,
+              "stage_cost_rent": 5.44,
+              "stage_cost_ops": 0.0,
+              "stage_cost_carbon": 0.0,
+              "stage_cost_total": 5.44
+            },
+            {
+              "type": "sail_to_unload",
+              "start": 34.0,
+              "end": 41.0,
+              "duration": 7,
+              "speed_index": 0,
+              "speed_tier": "high",
+              "speed_label": "High Speed",
+              "sailing_cost": 17.99,
+              "sailing_emission": 94.5,
+              "sailing_carbon_cost": 0.0,
+              "stage_cost_rent": 9.52,
+              "stage_cost_ops": 17.99,
+              "stage_cost_carbon": 0.0,
+              "stage_cost_total": 27.51,
+              "bp_rate": 2.57
+            },
+            {
+              "type": "unload_op",
+              "start": 41.0,
+              "end": 43.0,
+              "duration": 2,
+              "stage_cost_rent": 2.72,
+              "stage_cost_ops": 0.0,
+              "stage_cost_carbon": 0.0,
+              "stage_cost_total": 2.72
+            },
+            {
+              "type": "sail_return",
+              "start": 43.0,
+              "end": 50.0,
+              "duration": 7,
+              "speed_index": 0,
+              "speed_tier": "high",
+              "speed_label": "High Speed",
+              "sailing_cost": 17.99,
+              "sailing_emission": 94.5,
+              "sailing_carbon_cost": 0.0,
+              "stage_cost_rent": 9.52,
+              "stage_cost_ops": 17.99,
+              "stage_cost_carbon": 0.0,
+              "stage_cost_total": 27.51,
+              "bp_rate": 2.57
+            }
+          ]
+        }
+      ],
+      "summary": {
+        "total_cost": 70.796,
+        "total_emission": 189.0,
+        "total_carbon_cost": 0.0,
+        "hire_cost": 8.16,
+        "ops_cost": 35.98,
+        "bp_equiv_sail_cost": 35.98,
+        "ops_cost_new": 35.98,
+        "min_rd_sr_total": 19.04,
+        "identity_epsilon": -19.04
+      },
+      "robust": {
+        "gamma": 2.0,
+        "gamma_sea": 0.0,
+        "gamma_port": 0.0,
+        "delta_ht1": 0.0,
+        "delta_ht2": 0.0,
+        "delta_rt1": 0.0,
+        "delta_rt2": 0.0,
+        "nominal_time": 50,
+        "robust_time": 55,
+        "robust_cost": 70.796,
+        "T_nom_span": 20,
+        "T_rob_span": 25,
+        "robust_extra_time": 5.6000000000000005,
+        "cost_robust_uplift": 7.616000000000001,
+        "sea_budget": {
+          "overhead": 3.2,
+          "k": 2,
+          "frac": 0.0,
+          "next_best": 0.0,
+          "sum_top": 3.2,
+          "count": 2
+        },
+        "port_budget": {
+          "overhead": 2.4000000000000004,
+          "k": 2,
+          "frac": 0.0,
+          "next_best": 0.0,
+          "sum_top": 2.4000000000000004,
+          "count": 2
+        },
+        "use_robust_charter": true
+      }
+    },
+    {
+      "x": 1.0,
+      "vessel": {
+        "id": 2,
+        "name": "OIL2",
+        "type": "rent",
+        "start_time": 5,
+        "charter_start_time": 37.0,
+        "rent_day": 1.29
+      },
+      "missions": [
+        {
+          "mission_id": 7,
+          "unload_port_id": 1,
+          "stages": [
+            {
+              "type": "load_op",
+              "start": 37.0,
+              "end": 41.0,
+              "duration": 4,
+              "stage_cost_rent": 5.16,
+              "stage_cost_ops": 0.0,
+              "stage_cost_carbon": 0.0,
+              "stage_cost_total": 5.16
+            },
+            {
+              "type": "sail_to_unload",
+              "start": 41.0,
+              "end": 48.0,
+              "duration": 7,
+              "speed_index": 0,
+              "speed_tier": "high",
+              "speed_label": "High Speed",
+              "sailing_cost": 19.040000000000003,
+              "sailing_emission": 99.75,
+              "sailing_carbon_cost": 0.0,
+              "stage_cost_rent": 9.03,
+              "stage_cost_ops": 19.04,
+              "stage_cost_carbon": 0.0,
+              "stage_cost_total": 28.07,
+              "bp_rate": 2.72
+            },
+            {
+              "type": "unload_op",
+              "start": 48.0,
+              "end": 50.0,
+              "duration": 2,
+              "stage_cost_rent": 2.58,
+              "stage_cost_ops": 0.0,
+              "stage_cost_carbon": 0.0,
+              "stage_cost_total": 2.58
+            },
+            {
+              "type": "sail_return",
+              "start": 50.0,
+              "end": 57.0,
+              "duration": 7,
+              "speed_index": 0,
+              "speed_tier": "high",
+              "speed_label": "High Speed",
+              "sailing_cost": 19.040000000000003,
+              "sailing_emission": 99.75,
+              "sailing_carbon_cost": 0.0,
+              "stage_cost_rent": 9.03,
+              "stage_cost_ops": 19.04,
+              "stage_cost_carbon": 0.0,
+              "stage_cost_total": 28.07,
+              "bp_rate": 2.72
+            }
+          ]
+        }
+      ],
+      "summary": {
+        "total_cost": 71.10400000000001,
+        "total_emission": 199.5,
+        "total_carbon_cost": 0.0,
+        "hire_cost": 7.74,
+        "ops_cost": 38.08,
+        "bp_equiv_sail_cost": 38.08,
+        "ops_cost_new": 38.08,
+        "min_rd_sr_total": 18.06,
+        "identity_epsilon": -18.06
+      },
+      "robust": {
+        "gamma": 2.0,
+        "gamma_sea": 0.0,
+        "gamma_port": 0.0,
+        "delta_ht1": 0.0,
+        "delta_ht2": 0.0,
+        "delta_rt1": 0.0,
+        "delta_rt2": 0.0,
+        "nominal_time": 57,
+        "robust_time": 62,
+        "robust_cost": 71.10400000000001,
+        "T_nom_span": 20,
+        "T_rob_span": 25,
+        "robust_extra_time": 5.6000000000000005,
+        "cost_robust_uplift": 7.224000000000001,
+        "sea_budget": {
+          "overhead": 3.2,
+          "k": 2,
+          "frac": 0.0,
+          "next_best": 0.0,
+          "sum_top": 3.2,
+          "count": 2
+        },
+        "port_budget": {
+          "overhead": 2.4000000000000004,
+          "k": 2,
+          "frac": 0.0,
+          "next_best": 0.0,
+          "sum_top": 2.4000000000000004,
+          "count": 2
+        },
+        "use_robust_charter": true
+      }
+    }
+  ]
+}

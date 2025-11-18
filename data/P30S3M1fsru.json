@@ -1,0 +1,124 @@
+{
+  "missions": [
+    {
+      "id": 0,
+      "demand": 4.5,
+      "quantity": 4.5,
+      "unload_port_id": 0,
+      "port_id": 0,
+      "twl_pick_up": 0,
+      "twu_pick_up": 10,
+      "twl_deliver": 10,
+      "twu_deliver": 20,
+      "time_window_start": 0,
+      "time_window_end": 10,
+      "rt1": [
+        3,
+        4,
+        5
+      ],
+      "rt2": [
+        3,
+        4,
+        5
+      ],
+      "ht1": 2,
+      "ht2": 1,
+      "sail_time": 3,
+      "load_time": 2,
+      "unload_time": 1,
+      "em_price": 1000.0,
+      "emergency_freight": 100000.0,
+      "delta_ht1": 0.4,
+      "delta_ht2": 0.8,
+      "delta_rt1": [
+        0.8,
+        1.2,
+        2.0
+      ],
+      "delta_rt2": [
+        0.8,
+        1.2,
+        2.0
+      ]
+    }
+  ],
+  "vessels": [
+    {
+      "id": 0,
+      "name": "OIL8",
+      "rent_day": 2.14,
+      "carbon_day": 0.0,
+      "speedrent": [
+        5.0,
+        3.43,
+        2.57
+      ],
+      "speed_carbon": [
+        26.25,
+        18.0,
+        13.5
+      ],
+      "capacity": 5.0,
+      "start_time": 5,
+      "start_rent_time": 0,
+      "end_time": 30,
+      "vt": 1
+    }
+  ],
+  "ports": [
+    {
+      "id": 0,
+      "name": "沙A",
+      "berth_count": 1
+    },
+    {
+      "id": 1,
+      "name": "沙C",
+      "berth_count": 1
+    }
+  ],
+  "params": {
+    "mission_count": 1,
+    "vessel_count": 1,
+    "port_count": 2,
+    "horizon_length": 30,
+    "v1_cnt": 0,
+    "v2_cnt": 1,
+    "speed_count": 3,
+    "load_berth_count": 1,
+    "carbon_price": 0.0,
+    "cal_flag": 0,
+    "use_robust_charter": true,
+    "delta_sail_out": [],
+    "delta_sail_in": [],
+    "carbon_piecewise": 0,
+    "carbon_tiers": [],
+    "carbon_caps": [],
+    "fsru_enable": true,
+    "fsru_Rmax": 3.2,
+    "fsru_I0": 2.0,
+    "fsru_Imax": 30.0,
+    "fsru_s": 0.5,
+    "fsru_cbov": 100,
+    "fsru": {
+      "enable": true,
+      "Rmax": 3.2,
+      "I0": 2.0,
+      "Imax": 30.0,
+      "s": 0.5,
+      "cbov": 100
+    }
+  },
+  "meta": {
+    "robust": {
+      "use_robust_charter": true,
+      "delta_sail_out": [],
+      "delta_sail_in": []
+    },
+    "fsru": {
+      "note": "Buckets Noneh; Rmax=3.2 qty/hour; I0=2.0; Imax=30.0; S=[]",
+      "ablation_hint": "For ablation A (without FSRU), set fsru_enable=false or set Rmax/I0/sum(S) very large."
+    }
+  }
+}

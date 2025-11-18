@@ -1,0 +1,89 @@
+{
+  "status": "ok",
+  "error": null,
+  "baseline": "cg",
+  "input": "frsu_PieceWise_data\\P30S36M48.json",
+  "output_file": "MC_FSRUPIECEWISE_DATA\\P30S36M48_all_g3_gamma3_carbon0_result.json",
+  "mip": true,
+  "mip_result": {
+    "objective": 29411.412000000004,
+    "status": "integer optimal solution",
+    "solve_time_sec": 0.10458636283874512
+  },
+  "time_limit_sec": 3600,
+  "objective": 29411.412000000004,
+  "objective_series_tail": [
+    48000.0,
+    47055.252,
+    46110.504,
+    45167.526,
+    43290.67,
+    43290.67,
+    42353.488,
+    42353.488,
+    41416.306,
+    41416.306,
+    40479.21199999999,
+    40479.21199999999,
+    39545.44999999999,
+    39545.44999999999,
+    39545.44999999999,
+    38611.68799999999,
+    38611.68799999999,
+    38611.68799999999,
+    37678.855999999985,
+    37678.855999999985,
+    37678.855999999985,
+    36746.86399999998,
+    36746.86399999998,
+    36746.86399999998,
+    35826.88999999998,
+    34908.847999999976,
+    34908.847999999976,
+    33073.312000000005,
+    33073.312000000005,
+    33073.312000000005,
+    32157.139999999992,
+    32157.139999999992,
+    32157.139999999992,
+    30324.679999999993,
+    30324.679999999993,
+    30324.679999999993,
+    30324.679999999993,
+    29411.412000000004,
+    29411.412000000004
+  ],
+  "runtime_sec": 3612.0009367465973,
+  "aggregation": {
+    "total_emission": 14538.0,
+    "col_count": 740,
+    "var_count": 2258
+  },
+  "robust_settings": {
+    "gamma": 3.0,
+    "gamma_sea": 0.0,
+    "gamma_port": 0.0,
+    "use_robust_charter": true
+  },
+  "carbon_price": 0.0,
+  "piecewise_carbon": {
+    "active": 0,
+    "tiers": [],
+    "caps": []
+  },
+  "columns_total": 2258,
+  "iterations": 39,
+  "grouping": {
+    "mode": "all",
+    "group_size": null,
+    "group_full_every": 0,
+    "group_epoch": 20,
+    "group_anchor": 4,
+    "group_stall": 2
+  },
+  "schedule_file": "MC_FSRUPIECEWISE_DATA\\P30S36M48_all_g3_gamma3_carbon0_schedule.json",
+  "schedule_summary": {
+    "selected_columns": 18,
+    "total_vessels": 18
+  }
+}

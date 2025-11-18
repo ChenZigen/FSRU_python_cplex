@@ -1,0 +1,1222 @@
+{
+  "missions": [
+    {
+      "id": 0,
+      "demand": 8.0,
+      "quantity": 8.0,
+      "unload_port_id": 0,
+      "port_id": 0,
+      "twl_pick_up": 0,
+      "twu_pick_up": 10,
+      "twl_deliver": 10,
+      "twu_deliver": 20,
+      "time_window_start": 0,
+      "time_window_end": 10,
+      "rt1": [
+        5,
+        6,
+        7
+      ],
+      "rt2": [
+        4,
+        5,
+        6
+      ],
+      "ht1": 3,
+      "ht2": 1,
+      "sail_time": 5,
+      "load_time": 3,
+      "unload_time": 1,
+      "em_price": 1000.0,
+      "emergency_freight": 1000.0,
+      "delta_ht1": 0.4,
+      "delta_ht2": 0.8,
+      "delta_rt1": [
+        0.8,
+        1.6,
+        2.2
+      ],
+      "delta_rt2": [
+        0.8,
+        1.2,
+        2.0
+      ]
+    },
+    {
+      "id": 1,
+      "demand": 4.5,
+      "quantity": 4.5,
+      "unload_port_id": 0,
+      "port_id": 0,
+      "twl_pick_up": 0,
+      "twu_pick_up": 10,
+      "twl_deliver": 10,
+      "twu_deliver": 20,
+      "time_window_start": 0,
+      "time_window_end": 10,
+      "rt1": [
+        3,
+        4,
+        5
+      ],
+      "rt2": [
+        3,
+        4,
+        5
+      ],
+      "ht1": 2,
+      "ht2": 1,
+      "sail_time": 3,
+      "load_time": 2,
+      "unload_time": 1,
+      "em_price": 1000.0,
+      "emergency_freight": 100000.0,
+      "delta_ht1": 0.4,
+      "delta_ht2": 0.8,
+      "delta_rt1": [
+        0.8,
+        1.2,
+        2.0
+      ],
+      "delta_rt2": [
+        0.8,
+        1.2,
+        2.0
+      ]
+    },
+    {
+      "id": 2,
+      "demand": 4.0,
+      "quantity": 4.0,
+      "unload_port_id": 1,
+      "port_id": 1,
+      "twl_pick_up": 10,
+      "twu_pick_up": 20,
+      "twl_deliver": 20,
+      "twu_deliver": 30,
+      "time_window_start": 10,
+      "time_window_end": 20,
+      "rt1": [
+        4,
+        5,
+        6
+      ],
+      "rt2": [
+        4,
+        5,
+        6
+      ],
+      "ht1": 2,
+      "ht2": 1,
+      "sail_time": 4,
+      "load_time": 2,
+      "unload_time": 1,
+      "em_price": 1000.0,
+      "emergency_freight": 100000.0,
+      "delta_ht1": 0.4,
+      "delta_ht2": 0.8,
+      "delta_rt1": [
+        0.8,
+        1.2,
+        2.0
+      ],
+      "delta_rt2": [
+        0.8,
+        1.2,
+        2.0
+      ]
+    },
+    {
+      "id": 3,
+      "demand": 5.0,
+      "quantity": 5.0,
+      "unload_port_id": 1,
+      "port_id": 1,
+      "twl_pick_up": 10,
+      "twu_pick_up": 20,
+      "twl_deliver": 20,
+      "twu_deliver": 30,
+      "time_window_start": 10,
+      "time_window_end": 20,
+      "rt1": [
+        4,
+        5,
+        6
+      ],
+      "rt2": [
+        4,
+        5,
+        6
+      ],
+      "ht1": 2,
+      "ht2": 1,
+      "sail_time": 4,
+      "load_time": 2,
+      "unload_time": 1,
+      "em_price": 1000.0,
+      "emergency_freight": 100000.0,
+      "delta_ht1": 0.4,
+      "delta_ht2": 0.8,
+      "delta_rt1": [
+        0.8,
+        1.2,
+        2.0
+      ],
+      "delta_rt2": [
+        0.8,
+        1.2,
+        2.0
+      ]
+    },
+    {
+      "id": 4,
+      "demand": 4.5,
+      "quantity": 4.5,
+      "unload_port_id": 0,
+      "port_id": 0,
+      "twl_pick_up": 0,
+      "twu_pick_up": 10,
+      "twl_deliver": 10,
+      "twu_deliver": 20,
+      "time_window_start": 0,
+      "time_window_end": 10,
+      "rt1": [
+        3,
+        4,
+        5
+      ],
+      "rt2": [
+        3,
+        4,
+        5
+      ],
+      "ht1": 2,
+      "ht2": 1,
+      "sail_time": 3,
+      "load_time": 2,
+      "unload_time": 1,
+      "em_price": 1000.0,
+      "emergency_freight": 1000000.0,
+      "delta_ht1": 0.4,
+      "delta_ht2": 0.8,
+      "delta_rt1": [
+        0.8,
+        1.2,
+        2.0
+      ],
+      "delta_rt2": [
+        0.8,
+        1.2,
+        2.0
+      ]
+    },
+    {
+      "id": 5,
+      "demand": 4.0,
+      "quantity": 4.0,
+      "unload_port_id": 1,
+      "port_id": 1,
+      "twl_pick_up": 10,
+      "twu_pick_up": 20,
+      "twl_deliver": 20,
+      "twu_deliver": 30,
+      "time_window_start": 10,
+      "time_window_end": 20,
+      "rt1": [
+        4,
+        5,
+        6
+      ],
+      "rt2": [
+        4,
+        5,
+        6
+      ],
+      "ht1": 2,
+      "ht2": 1,
+      "sail_time": 4,
+      "load_time": 2,
+      "unload_time": 1,
+      "em_price": 1000.0,
+      "emergency_freight": 1000000.0,
+      "delta_ht1": 0.4,
+      "delta_ht2": 0.8,
+      "delta_rt1": [
+        0.8,
+        1.2,
+        2.0
+      ],
+      "delta_rt2": [
+        0.8,
+        1.2,
+        2.0
+      ]
+    },
+    {
+      "id": 6,
+      "demand": 5.0,
+      "quantity": 5.0,
+      "unload_port_id": 1,
+      "port_id": 1,
+      "twl_pick_up": 10,
+      "twu_pick_up": 20,
+      "twl_deliver": 20,
+      "twu_deliver": 30,
+      "time_window_start": 10,
+      "time_window_end": 20,
+      "rt1": [
+        4,
+        5,
+        6
+      ],
+      "rt2": [
+        4,
+        5,
+        6
+      ],
+      "ht1": 2,
+      "ht2": 1,
+      "sail_time": 4,
+      "load_time": 2,
+      "unload_time": 1,
+      "em_price": 1000.0,
+      "emergency_freight": 1000000.0,
+      "delta_ht1": 0.4,
+      "delta_ht2": 0.8,
+      "delta_rt1": [
+        0.8,
+        1.2,
+        2.0
+      ],
+      "delta_rt2": [
+        0.8,
+        1.2,
+        2.0
+      ]
+    }
+  ],
+  "vessels": [
+    {
+      "id": 0,
+      "name": "OIL1",
+      "rent_day": 5.71,
+      "carbon_day": 0.0,
+      "speedrent": [
+        11.0,
+        7.57,
+        5.43
+      ],
+      "speed_carbon": [
+        57.75,
+        39.75,
+        28.5
+      ],
+      "capacity": 12.0,
+      "start_time": 5,
+      "start_rent_time": 0,
+      "end_time": 30,
+      "vt": 1
+    },
+    {
+      "id": 1,
+      "name": "LNG1",
+      "rent_day": 10.29,
+      "carbon_day": 0.0,
+      "speedrent": [
+        8.8,
+        6.06,
+        4.34
+      ],
+      "speed_carbon": [
+        34.65,
+        23.85,
+        17.1
+      ],
+      "capacity": 12.0,
+      "start_time": 5,
+      "start_rent_time": 0,
+      "end_time": 30,
+      "vt": 1
+    },
+    {
+      "id": 2,
+      "name": "OIL2",
+      "rent_day": 2.57,
+      "carbon_day": 0.0,
+      "speedrent": [
+        5.43,
+        3.8,
+        2.86
+      ],
+      "speed_carbon": [
+        28.5,
+        19.95,
+        15.0
+      ],
+      "capacity": 6.0,
+      "start_time": 3,
+      "start_rent_time": 0,
+      "end_time": 30,
+      "vt": 1
+    },
+    {
+      "id": 3,
+      "name": "OIL3",
+      "rent_day": 2.71,
+      "carbon_day": 0.0,
+      "speedrent": [
+        5.71,
+        3.86,
+        2.86
+      ],
+      "speed_carbon": [
+        30.0,
+        20.25,
+        15.0
+      ],
+      "capacity": 7.0,
+      "start_time": 0,
+      "start_rent_time": 0,
+      "end_time": 30,
+      "vt": 1
+    },
+    {
+      "id": 4,
+      "name": "LNG2",
+      "rent_day": 4.89,
+      "carbon_day": 0.0,
+      "speedrent": [
+        4.57,
+        3.09,
+        2.29
+      ],
+      "speed_carbon": [
+        18.0,
+        12.15,
+        9.0
+      ],
+      "capacity": 7.0,
+      "start_time": 0,
+      "start_rent_time": 0,
+      "end_time": 30,
+      "vt": 1
+    },
+    {
+      "id": 5,
+      "name": "OIL4",
+      "rent_day": 5.43,
+      "carbon_day": 0.0,
+      "speedrent": [
+        10.43,
+        7.0,
+        5.29
+      ],
+      "speed_carbon": [
+        54.75,
+        36.75,
+        27.75
+      ],
+      "capacity": 11.0,
+      "start_time": 2,
+      "start_rent_time": 0,
+      "end_time": 30,
+      "vt": 1
+    },
+    {
+      "id": 6,
+      "name": "LNG3",
+      "rent_day": 9.77,
+      "carbon_day": 0.0,
+      "speedrent": [
+        8.96,
+        5.6,
+        4.23
+      ],
+      "speed_carbon": [
+        32.85,
+        22.05,
+        16.65
+      ],
+      "capacity": 11.0,
+      "start_time": 2,
+      "start_rent_time": 0,
+      "end_time": 30,
+      "vt": 1
+    },
+    {
+      "id": 7,
+      "name": "OIL5",
+      "rent_day": 2.29,
+      "carbon_day": 0.0,
+      "speedrent": [
+        5.0,
+        3.43,
+        2.57
+      ],
+      "speed_carbon": [
+        26.25,
+        18.0,
+        13.5
+      ],
+      "capacity": 5.0,
+      "start_time": 5,
+      "start_rent_time": 0,
+      "end_time": 30,
+      "vt": 1
+    },
+    {
+      "id": 8,
+      "name": "OIL6",
+      "rent_day": 2.57,
+      "carbon_day": 0.0,
+      "speedrent": [
+        5.57,
+        3.8,
+        3.0
+      ],
+      "speed_carbon": [
+        29.25,
+        19.95,
+        15.75
+      ],
+      "capacity": 6.0,
+      "start_time": 10,
+      "start_rent_time": 0,
+      "end_time": 30,
+      "vt": 1
+    },
+    {
+      "id": 9,
+      "name": "LNG4",
+      "rent_day": 4.63,
+      "carbon_day": 0.0,
+      "speedrent": [
+        4.46,
+        3.04,
+        2.4
+      ],
+      "speed_carbon": [
+        17.55,
+        11.97,
+        9.45
+      ],
+      "capacity": 6.0,
+      "start_time": 10,
+      "start_rent_time": 0,
+      "end_time": 30,
+      "vt": 1
+    },
+    {
+      "id": 10,
+      "name": "OIL7",
+      "rent_day": 5.29,
+      "carbon_day": 0.0,
+      "speedrent": [
+        10.43,
+        7.14,
+        5.14
+      ],
+      "speed_carbon": [
+        54.75,
+        37.5,
+        27.0
+      ],
+      "capacity": 11.0,
+      "start_time": 1,
+      "start_rent_time": 0,
+      "end_time": 30,
+      "vt": 1
+    },
+    {
+      "id": 11,
+      "name": "LNG5",
+      "rent_day": 9.51,
+      "carbon_day": 0.0,
+      "speedrent": [
+        8.34,
+        5.71,
+        4.11
+      ],
+      "speed_carbon": [
+        32.85,
+        22.5,
+        16.2
+      ],
+      "capacity": 11.0,
+      "start_time": 1,
+      "start_rent_time": 0,
+      "end_time": 30,
+      "vt": 1
+    },
+    {
+      "id": 12,
+      "name": "OIL8",
+      "rent_day": 2.14,
+      "carbon_day": 0.0,
+      "speedrent": [
+        5.0,
+        3.43,
+        2.57
+      ],
+      "speed_carbon": [
+        26.25,
+        18.0,
+        13.5
+      ],
+      "capacity": 5.0,
+      "start_time": 5,
+      "start_rent_time": 0,
+      "end_time": 30,
+      "vt": 1
+    },
+    {
+      "id": 13,
+      "name": "LNG6",
+      "rent_day": 3.86,
+      "carbon_day": 0.0,
+      "speedrent": [
+        4.0,
+        2.74,
+        2.06
+      ],
+      "speed_carbon": [
+        15.75,
+        10.8,
+        8.1
+      ],
+      "capacity": 5.0,
+      "start_time": 5,
+      "start_rent_time": 0,
+      "end_time": 30,
+      "vt": 1
+    },
+    {
+      "id": 14,
+      "name": "OIL9",
+      "rent_day": 2.57,
+      "carbon_day": 0.0,
+      "speedrent": [
+        5.14,
+        3.71,
+        3.0
+      ],
+      "speed_carbon": [
+        27.0,
+        19.5,
+        15.75
+      ],
+      "capacity": 6.0,
+      "start_time": 9,
+      "start_rent_time": 0,
+      "end_time": 30,
+      "vt": 1
+    },
+    {
+      "id": 15,
+      "name": "OIL10",
+      "rent_day": 5.71,
+      "carbon_day": 0.0,
+      "speedrent": [
+        11.14,
+        7.57,
+        5.57
+      ],
+      "speed_carbon": [
+        58.5,
+        39.75,
+        29.25
+      ],
+      "capacity": 12.0,
+      "start_time": 3,
+      "start_rent_time": 0,
+      "end_time": 30,
+      "vt": 1
+    },
+    {
+      "id": 16,
+      "name": "LNG7",
+      "rent_day": 10.29,
+      "carbon_day": 0.0,
+      "speedrent": [
+        8.91,
+        6.06,
+        4.46
+      ],
+      "speed_carbon": [
+        35.1,
+        23.85,
+        17.55
+      ],
+      "capacity": 12.0,
+      "start_time": 3,
+      "start_rent_time": 0,
+      "end_time": 30,
+      "vt": 1
+    },
+    {
+      "id": 17,
+      "name": "OIL11",
+      "rent_day": 2.71,
+      "carbon_day": 0.0,
+      "speedrent": [
+        5.14,
+        3.8,
+        2.71
+      ],
+      "speed_carbon": [
+        27.0,
+        19.95,
+        14.25
+      ],
+      "capacity": 6.0,
+      "start_time": 1,
+      "start_rent_time": 0,
+      "end_time": 30,
+      "vt": 1
+    },
+    {
+      "id": 18,
+      "name": "OIL12",
+      "rent_day": 2.86,
+      "carbon_day": 0.0,
+      "speedrent": [
+        5.57,
+        3.86,
+        2.71
+      ],
+      "speed_carbon": [
+        29.25,
+        20.25,
+        14.25
+      ],
+      "capacity": 7.0,
+      "start_time": 0,
+      "start_rent_time": 0,
+      "end_time": 30,
+      "vt": 1
+    },
+    {
+      "id": 19,
+      "name": "LNG8",
+      "rent_day": 4.89,
+      "carbon_day": 0.0,
+      "speedrent": [
+        4.11,
+        3.04,
+        2.17
+      ],
+      "speed_carbon": [
+        17.55,
+        12.15,
+        8.55
+      ],
+      "capacity": 6.0,
+      "start_time": 9,
+      "start_rent_time": 0,
+      "end_time": 30,
+      "vt": 1
+    },
+    {
+      "id": 20,
+      "name": "OIL14",
+      "rent_day": 5.86,
+      "carbon_day": 0.0,
+      "speedrent": [
+        11.0,
+        7.57,
+        5.71
+      ],
+      "speed_carbon": [
+        57.75,
+        39.75,
+        30.0
+      ],
+      "capacity": 12.0,
+      "start_time": 3,
+      "start_rent_time": 0,
+      "end_time": 30,
+      "vt": 1
+    },
+    {
+      "id": 21,
+      "name": "LNG9",
+      "rent_day": 10.29,
+      "carbon_day": 0.0,
+      "speedrent": [
+        8.8,
+        6.06,
+        4.57
+      ],
+      "speed_carbon": [
+        34.65,
+        23.85,
+        18.0
+      ],
+      "capacity": 12.0,
+      "start_time": 3,
+      "start_rent_time": 0,
+      "end_time": 30,
+      "vt": 1
+    },
+    {
+      "id": 22,
+      "name": "OIL15",
+      "rent_day": 2.71,
+      "carbon_day": 0.0,
+      "speedrent": [
+        5.0,
+        3.8,
+        2.86
+      ],
+      "speed_carbon": [
+        26.25,
+        19.95,
+        15.0
+      ],
+      "capacity": 6.0,
+      "start_time": 1,
+      "start_rent_time": 0,
+      "end_time": 30,
+      "vt": 1
+    },
+    {
+      "id": 23,
+      "name": "OIL16",
+      "rent_day": 2.71,
+      "carbon_day": 0.0,
+      "speedrent": [
+        5.71,
+        3.86,
+        3.0
+      ],
+      "speed_carbon": [
+        30.0,
+        20.25,
+        15.75
+      ],
+      "capacity": 7.0,
+      "start_time": 0,
+      "start_rent_time": 0,
+      "end_time": 30,
+      "vt": 1
+    },
+    {
+      "id": 24,
+      "name": "LNG10",
+      "rent_day": 4.89,
+      "carbon_day": 0.0,
+      "speedrent": [
+        4.57,
+        3.09,
+        2.4
+      ],
+      "speed_carbon": [
+        18.0,
+        12.15,
+        9.45
+      ],
+      "capacity": 7.0,
+      "start_time": 0,
+      "start_rent_time": 0,
+      "end_time": 30,
+      "vt": 1
+    },
+    {
+      "id": 25,
+      "name": "OIL17",
+      "rent_day": 5.57,
+      "carbon_day": 0.0,
+      "speedrent": [
+        10.86,
+        7.71,
+        5.71
+      ],
+      "speed_carbon": [
+        57.0,
+        40.5,
+        30.0
+      ],
+      "capacity": 12.0,
+      "start_time": 3,
+      "start_rent_time": 0,
+      "end_time": 30,
+      "vt": 1
+    },
+    {
+      "id": 26,
+      "name": "LNG11",
+      "rent_day": 9.75,
+      "carbon_day": 0.0,
+      "speedrent": [
+        8.69,
+        6.17,
+        4.57
+      ],
+      "speed_carbon": [
+        34.2,
+        24.3,
+        18.0
+      ],
+      "capacity": 12.0,
+      "start_time": 3,
+      "start_rent_time": 0,
+      "end_time": 30,
+      "vt": 1
+    },
+    {
+      "id": 27,
+      "name": "OIL18",
+      "rent_day": 2.86,
+      "carbon_day": 0.0,
+      "speedrent": [
+        5.71,
+        3.8,
+        2.86
+      ],
+      "speed_carbon": [
+        30.0,
+        19.95,
+        15.0
+      ],
+      "capacity": 6.0,
+      "start_time": 1,
+      "start_rent_time": 0,
+      "end_time": 30,
+      "vt": 1
+    },
+    {
+      "id": 28,
+      "name": "OIL19",
+      "rent_day": 3.0,
+      "carbon_day": 0.0,
+      "speedrent": [
+        5.71,
+        3.71,
+        2.71
+      ],
+      "speed_carbon": [
+        30.0,
+        19.5,
+        14.25
+      ],
+      "capacity": 7.0,
+      "start_time": 0,
+      "start_rent_time": 0,
+      "end_time": 30,
+      "vt": 1
+    },
+    {
+      "id": 29,
+      "name": "LNG12",
+      "rent_day": 5.4,
+      "carbon_day": 0.0,
+      "speedrent": [
+        4.57,
+        2.97,
+        2.17
+      ],
+      "speed_carbon": [
+        18.0,
+        11.7,
+        8.55
+      ],
+      "capacity": 7.0,
+      "start_time": 0,
+      "start_rent_time": 0,
+      "end_time": 30,
+      "vt": 1
+    },
+    {
+      "id": 30,
+      "name": "OIL20",
+      "rent_day": 5.43,
+      "carbon_day": 0.0,
+      "speedrent": [
+        10.57,
+        7.71,
+        5.71
+      ],
+      "speed_carbon": [
+        55.5,
+        40.5,
+        30.0
+      ],
+      "capacity": 11.0,
+      "start_time": 2,
+      "start_rent_time": 0,
+      "end_time": 30,
+      "vt": 1
+    },
+    {
+      "id": 31,
+      "name": "LNG13",
+      "rent_day": 9.5,
+      "carbon_day": 0.0,
+      "speedrent": [
+        8.46,
+        6.17,
+        4.57
+      ],
+      "speed_carbon": [
+        33.3,
+        24.3,
+        18.0
+      ],
+      "capacity": 11.0,
+      "start_time": 2,
+      "start_rent_time": 0,
+      "end_time": 30,
+      "vt": 1
+    },
+    {
+      "id": 32,
+      "name": "OIL21",
+      "rent_day": 2.14,
+      "carbon_day": 0.0,
+      "speedrent": [
+        5.0,
+        3.43,
+        2.71
+      ],
+      "speed_carbon": [
+        26.25,
+        18.0,
+        14.25
+      ],
+      "capacity": 5.0,
+      "start_time": 5,
+      "start_rent_time": 0,
+      "end_time": 30,
+      "vt": 1
+    },
+    {
+      "id": 33,
+      "name": "LNG14",
+      "rent_day": 3.86,
+      "carbon_day": 0.0,
+      "speedrent": [
+        4.0,
+        2.74,
+        2.17
+      ],
+      "speed_carbon": [
+        15.75,
+        10.8,
+        8.55
+      ],
+      "capacity": 5.0,
+      "start_time": 5,
+      "start_rent_time": 0,
+      "end_time": 30,
+      "vt": 1
+    },
+    {
+      "id": 34,
+      "name": "OIL22",
+      "rent_day": 2.71,
+      "carbon_day": 0.0,
+      "speedrent": [
+        5.57,
+        3.8,
+        2.86
+      ],
+      "speed_carbon": [
+        29.25,
+        19.95,
+        15.0
+      ],
+      "capacity": 6.0,
+      "start_time": 10,
+      "start_rent_time": 0,
+      "end_time": 30,
+      "vt": 1
+    },
+    {
+      "id": 35,
+      "name": "OIL23",
+      "rent_day": 5.71,
+      "carbon_day": 0.0,
+      "speedrent": [
+        11.0,
+        7.57,
+        5.57
+      ],
+      "speed_carbon": [
+        57.75,
+        39.75,
+        29.25
+      ],
+      "capacity": 12.0,
+      "start_time": 5,
+      "start_rent_time": 0,
+      "end_time": 30,
+      "vt": 1
+    },
+    {
+      "id": 36,
+      "name": "LNG15",
+      "rent_day": 10.29,
+      "carbon_day": 0.0,
+      "speedrent": [
+        8.8,
+        6.06,
+        4.46
+      ],
+      "speed_carbon": [
+        34.65,
+        23.85,
+        17.55
+      ],
+      "capacity": 12.0,
+      "start_time": 3,
+      "start_rent_time": 0,
+      "end_time": 30,
+      "vt": 1
+    },
+    {
+      "id": 37,
+      "name": "OIL24",
+      "rent_day": 2.71,
+      "carbon_day": 0.0,
+      "speedrent": [
+        5.14,
+        3.86,
+        2.71
+      ],
+      "speed_carbon": [
+        27.0,
+        20.25,
+        14.25
+      ],
+      "capacity": 6.0,
+      "start_time": 3,
+      "start_rent_time": 0,
+      "end_time": 30,
+      "vt": 1
+    },
+    {
+      "id": 38,
+      "name": "OIL25",
+      "rent_day": 3.14,
+      "carbon_day": 0.0,
+      "speedrent": [
+        5.71,
+        3.93,
+        2.86
+      ],
+      "speed_carbon": [
+        30.0,
+        20.625,
+        15.0
+      ],
+      "capacity": 7.0,
+      "start_time": 0,
+      "start_rent_time": 0,
+      "end_time": 30,
+      "vt": 1
+    },
+    {
+      "id": 39,
+      "name": "LNG16",
+      "rent_day": 5.66,
+      "carbon_day": 0.0,
+      "speedrent": [
+        4.57,
+        3.14,
+        2.29
+      ],
+      "speed_carbon": [
+        18.0,
+        12.375,
+        9.0
+      ],
+      "capacity": 7.0,
+      "start_time": 0,
+      "start_rent_time": 0,
+      "end_time": 30,
+      "vt": 1
+    }
+  ],
+  "ports": [
+    {
+      "id": 0,
+      "name": "沙A",
+      "berth_count": 1
+    },
+    {
+      "id": 1,
+      "name": "沙C",
+      "berth_count": 1
+    }
+  ],
+  "params": {
+    "mission_count": 8,
+    "vessel_count": 40,
+    "port_count": 2,
+    "horizon_length": 30,
+    "v1_cnt": 0,
+    "v2_cnt": 40,
+    "speed_count": 3,
+    "load_berth_count": 1,
+    "carbon_price": 0.2,
+    "cal_flag": 0,
+    "use_robust_charter": true,
+    "delta_sail_out": [],
+    "delta_sail_in": [],
+    "carbon_piecewise": 0,
+    "carbon_tiers": [],
+    "carbon_caps": [],
+    "fsru_enable": true,
+    "fsru_bucket_hours": 8,
+    "fsru_bucket_count": 4,
+    "fsru_bucket_edges": [
+      0,
+      8,
+      16,
+      24,
+      30
+    ],
+    "fsru_Rmax": 2.5,
+    "fsru_I0": 2.0,
+    "fsru_Imax": 30.0,
+    "fsru_S": [
+      5.0,
+      6.0,
+      5.0,
+      6.0
+    ],
+    "fsru": {
+      "enable": true,
+      "bucket_hours": 8,
+      "bucket_count": 4,
+      "bucket_edges": [
+        0,
+        8,
+        16,
+        24,
+        30
+      ],
+      "Rmax": 2.5,
+      "I0": 2.0,
+      "Imax": 30.0,
+      "S": [
+        5.0,
+        6.0,
+        5.0,
+        6.0
+      ]
+    }
+  },
+  "meta": {
+    "robust": {
+      "use_robust_charter": true,
+      "delta_sail_out": [],
+      "delta_sail_in": []
+    },
+    "fsru": {
+      "note": "Buckets 8h; Rmax=2.5 qty/hour; I0=2.0; Imax=30.0; S=[5.0, 6.0, 5.0, 6.0]",
+      "ablation_hint": "For ablation A (without FSRU), set fsru_enable=false or set Rmax/I0/sum(S) very large."
+    }
+  },
+  "mission_count": 7
+}

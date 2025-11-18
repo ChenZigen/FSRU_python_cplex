@@ -1,0 +1,91 @@
+{
+  "status": "ok",
+  "error": null,
+  "baseline": "cg",
+  "input": "frsu_PieceWise_data\\P30S33M44.json",
+  "output_file": "MC_FSRUPIECEWISE_DATA\\P30S33M44_all_g3_gamma3_carbon0_result.json",
+  "mip": true,
+  "mip_result": {
+    "objective": 18199.584,
+    "status": "integer optimal solution",
+    "solve_time_sec": 0.1197662353515625
+  },
+  "time_limit_sec": 3600,
+  "objective": 18199.584,
+  "objective_series_tail": [
+    44000.0,
+    43055.252,
+    42110.504,
+    41167.526,
+    39290.67,
+    39290.67,
+    38353.488,
+    38353.488,
+    37416.306,
+    37416.306,
+    36479.212,
+    36479.212,
+    35545.45,
+    35545.45,
+    34612.414,
+    33678.651999999995,
+    33678.651999999995,
+    33678.651999999995,
+    31826.416,
+    30893.380000000005,
+    29973.406000000003,
+    29973.406000000003,
+    29973.406000000003,
+    28137.709999999995,
+    27219.667999999998,
+    27219.667999999998,
+    26304.636,
+    26304.636,
+    25389.904000000002,
+    24476.804,
+    23565.816000000003,
+    22665.390000000003,
+    21765.752000000004,
+    20869.793999999998,
+    19973.836000000007,
+    19084.916000000012,
+    18199.584000000006,
+    18199.584000000006,
+    18199.584000000006,
+    18199.584000000006,
+    18199.584
+  ],
+  "runtime_sec": 3617.816287279129,
+  "aggregation": {
+    "total_emission": 13067.85,
+    "col_count": 780,
+    "var_count": 2174
+  },
+  "robust_settings": {
+    "gamma": 3.0,
+    "gamma_sea": 0.0,
+    "gamma_port": 0.0,
+    "use_robust_charter": true
+  },
+  "carbon_price": 0.0,
+  "piecewise_carbon": {
+    "active": 0,
+    "tiers": [],
+    "caps": []
+  },
+  "columns_total": 2174,
+  "iterations": 41,
+  "grouping": {
+    "mode": "all",
+    "group_size": null,
+    "group_full_every": 0,
+    "group_epoch": 20,
+    "group_anchor": 4,
+    "group_stall": 2
+  },
+  "schedule_file": "MC_FSRUPIECEWISE_DATA\\P30S33M44_all_g3_gamma3_carbon0_schedule.json",
+  "schedule_summary": {
+    "selected_columns": 24,
+    "total_vessels": 24
+  }
+}

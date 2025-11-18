@@ -1,0 +1,58 @@
+{
+  "status": "ok",
+  "error": null,
+  "baseline": "cg",
+  "input": "frsu_PieceWise_data\\P120S3M4.json",
+  "output_file": "MC_FSRUPIECEWISE_DATA\\P120S3M4_all_g2_gamma2_carbon0_result.json",
+  "mip": true,
+  "mip_result": {
+    "objective": 1163.04,
+    "status": "integer optimal solution",
+    "solve_time_sec": 0.12299060821533203
+  },
+  "time_limit_sec": 3600,
+  "objective": 1163.04,
+  "objective_series_tail": [
+    4000.0,
+    2101.472,
+    1163.04,
+    588.5308750000027,
+    588.5308750000028,
+    568.0847250000029,
+    567.0497250000028,
+    1163.04
+  ],
+  "runtime_sec": 1559.999825000763,
+  "aggregation": {
+    "total_emission": 0.0,
+    "col_count": 120,
+    "var_count": 724
+  },
+  "robust_settings": {
+    "gamma": 2.0,
+    "gamma_sea": 0.0,
+    "gamma_port": 0.0,
+    "use_robust_charter": true
+  },
+  "carbon_price": 0.0,
+  "piecewise_carbon": {
+    "active": 0,
+    "tiers": [],
+    "caps": []
+  },
+  "columns_total": 724,
+  "iterations": 8,
+  "grouping": {
+    "mode": "all",
+    "group_size": null,
+    "group_full_every": 0,
+    "group_epoch": 20,
+    "group_anchor": 4,
+    "group_stall": 2
+  },
+  "schedule_file": "MC_FSRUPIECEWISE_DATA\\P120S3M4_all_g2_gamma2_carbon0_schedule.json",
+  "schedule_summary": {
+    "selected_columns": 2,
+    "total_vessels": 2
+  }
+}

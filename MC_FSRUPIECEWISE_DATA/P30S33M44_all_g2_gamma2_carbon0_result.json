@@ -1,0 +1,93 @@
+{
+  "status": "ok",
+  "error": null,
+  "baseline": "cg",
+  "input": "frsu_PieceWise_data\\P30S33M44.json",
+  "output_file": "MC_FSRUPIECEWISE_DATA\\P30S33M44_all_g2_gamma2_carbon0_result.json",
+  "mip": true,
+  "mip_result": {
+    "objective": 18122.298,
+    "status": "integer optimal solution",
+    "solve_time_sec": 0.14428114891052246
+  },
+  "time_limit_sec": 3600,
+  "objective": 18122.298,
+  "objective_series_tail": [
+    44000.0,
+    43055.252,
+    42110.504,
+    41167.526,
+    39290.67,
+    39290.67,
+    38353.488,
+    38353.488,
+    37416.306,
+    37416.306,
+    36479.212,
+    36479.212,
+    35545.45,
+    35545.45,
+    34609.84600000001,
+    33676.083999999995,
+    33676.083999999995,
+    33676.083999999995,
+    31820.416,
+    30899.73,
+    29979.755999999998,
+    29060.274,
+    29060.274,
+    28142.232,
+    27224.819999999996,
+    27224.819999999996,
+    26309.787999999997,
+    26309.787999999997,
+    26309.787999999997,
+    25394.867999999995,
+    24470.871999999996,
+    24470.871999999996,
+    23557.883999999995,
+    22634.458,
+    22634.458,
+    20827.586000000003,
+    20827.586000000003,
+    19989.744000000002,
+    19927.159999999993,
+    19034.985999999994,
+    19034.985999999994,
+    18122.297999999995,
+    18122.298
+  ],
+  "runtime_sec": 3641.066955804825,
+  "aggregation": {
+    "total_emission": 12456.0,
+    "col_count": 820,
+    "var_count": 2214
+  },
+  "robust_settings": {
+    "gamma": 2.0,
+    "gamma_sea": 0.0,
+    "gamma_port": 0.0,
+    "use_robust_charter": true
+  },
+  "carbon_price": 0.0,
+  "piecewise_carbon": {
+    "active": 0,
+    "tiers": [],
+    "caps": []
+  },
+  "columns_total": 2214,
+  "iterations": 43,
+  "grouping": {
+    "mode": "all",
+    "group_size": null,
+    "group_full_every": 0,
+    "group_epoch": 20,
+    "group_anchor": 4,
+    "group_stall": 2
+  },
+  "schedule_file": "MC_FSRUPIECEWISE_DATA\\P30S33M44_all_g2_gamma2_carbon0_schedule.json",
+  "schedule_summary": {
+    "selected_columns": 21,
+    "total_vessels": 21
+  }
+}

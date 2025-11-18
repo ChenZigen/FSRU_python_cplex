@@ -1,0 +1,91 @@
+{
+  "status": "ok",
+  "error": null,
+  "baseline": "cg",
+  "input": "frsu_PieceWise_data\\P30S33M44.json",
+  "output_file": "MC_FSRUPIECEWISE_DATA\\P30S33M44_all_g0_gamma0_carbon0_result.json",
+  "mip": true,
+  "mip_result": {
+    "objective": 14254.869999999999,
+    "status": "integer optimal solution",
+    "solve_time_sec": 0.15418267250061035
+  },
+  "time_limit_sec": 3600,
+  "objective": 14254.869999999999,
+  "objective_series_tail": [
+    44000.0,
+    42123.35999999999,
+    42123.35999999999,
+    40278.69999999999,
+    40278.69999999999,
+    40278.69999999999,
+    39327.959999999985,
+    38377.21999999998,
+    38377.21999999998,
+    37427.829999999994,
+    37427.829999999994,
+    36482.22,
+    36482.22,
+    34592.680000000015,
+    34592.680000000015,
+    34592.680000000015,
+    33654.8,
+    32710.510000000006,
+    31772.63,
+    31772.63,
+    29905.11,
+    29905.11,
+    28037.589999999997,
+    26182.23,
+    26182.23,
+    26182.23,
+    25256.39,
+    25254.43,
+    24328.590000000004,
+    24328.590000000004,
+    22479.350000000002,
+    22479.350000000002,
+    19708.850000000006,
+    19708.850000000006,
+    17886.33000000001,
+    17886.33000000001,
+    17429.634999999984,
+    16060.09,
+    16060.09,
+    14254.869999999999,
+    14254.869999999999
+  ],
+  "runtime_sec": 3607.599224090576,
+  "aggregation": {
+    "total_emission": 11727.119999999999,
+    "col_count": 780,
+    "var_count": 2174
+  },
+  "robust_settings": {
+    "gamma": 0.0,
+    "gamma_sea": 0.0,
+    "gamma_port": 0.0,
+    "use_robust_charter": true
+  },
+  "carbon_price": 0.0,
+  "piecewise_carbon": {
+    "active": 0,
+    "tiers": [],
+    "caps": []
+  },
+  "columns_total": 2174,
+  "iterations": 41,
+  "grouping": {
+    "mode": "all",
+    "group_size": null,
+    "group_full_every": 0,
+    "group_epoch": 20,
+    "group_anchor": 4,
+    "group_stall": 2
+  },
+  "schedule_file": "MC_FSRUPIECEWISE_DATA\\P30S33M44_all_g0_gamma0_carbon0_schedule.json",
+  "schedule_summary": {
+    "selected_columns": 24,
+    "total_vessels": 24
+  }
+}
